@@ -1,0 +1,796 @@
+{
+ "packs": [
+  {
+   "name": "city",
+   "file": "packed/city.glb",
+   "mode": "city",
+   "status": "EXISTING",
+   "reflect": "none",
+   "packOptions": "--max=2048"
+  },
+  {
+   "name": "city_south",
+   "file": "packed/city_south.glb",
+   "mode": "city",
+   "status": "EXISTING",
+   "reflect": "none",
+   "packOptions": "--max=1024",
+   "tile": 250
+  },
+  {
+   "name": "city_far",
+   "file": "packed/city_far.glb",
+   "mode": "city",
+   "status": "EXISTING",
+   "reflect": "only",
+   "packOptions": "--max=1024"
+  },
+  {
+   "name": "bridge",
+   "file": "packed/bridge.glb",
+   "mode": "tint",
+   "lights": "bridge.lights.json",
+   "lightmap": "lm/bridge",
+   "lampScale": 10,
+   "tile": 90,
+   "notIn": [
+    121,
+    362,
+    46
+   ]
+  },
+  {
+   "name": "promenade",
+   "file": "packed/promenade.glb",
+   "mode": "auto",
+   "lights": "promenade.lights.json",
+   "reflect": "ground",
+   "lightmap": "lm/promenade",
+   "lampScale": 0.799,
+   "tile": 55,
+   "near": [
+    -10,
+    30,
+    265
+   ],
+   "hide": [
+    "prom_scatter_wood"
+   ]
+  },
+  {
+   "name": "hall",
+   "file": "packed/hall.glb",
+   "mode": "tint",
+   "notIn": [
+    121,
+    362,
+    46
+   ]
+  },
+  {
+   "name": "northbank",
+   "file": "packed/northbank.glb",
+   "mode": "tint",
+   "lights": "northbank.lights.json",
+   "lightmap": "lm/northbank",
+   "lampScale": 5.505,
+   "notIn": [
+    121,
+    362,
+    46
+   ]
+  },
+  {
+   "name": "swanston",
+   "file": "packed/swanston.glb",
+   "mode": "street",
+   "lights": "swanston.lights.json",
+   "reflect": "ground",
+   "lightmap": "lm/swanston",
+   "lampScale": 5.373,
+   "near": [
+    -18,
+    320,
+    275
+   ],
+   "tile": 1000
+  },
+  {
+   "name": "links",
+   "file": "packed/links.glb",
+   "mode": "street",
+   "lights": "links.lights.json",
+   "reflect": "ground",
+   "near": [
+    60,
+    300,
+    330
+   ]
+  },
+  {
+   "name": "future",
+   "file": "packed/future.glb",
+   "mode": "ao",
+   "status": "INVENTED",
+   "lights": "future.lights.json",
+   "packOptions": "--max=2048"
+  },
+  {
+   "name": "retrofits",
+   "file": "packed/retrofits.glb",
+   "mode": "ao",
+   "status": "INVENTED",
+   "reflect": "river",
+   "packOptions": "--max=2048",
+   "hide": [
+    "R_814397"
+   ]
+  },
+  {
+   "name": "trees",
+   "file": "packed/trees.glb",
+   "mode": "ao",
+   "library": true,
+   "packOptions": "--max=1024"
+  },
+  {
+   "name": "tram",
+   "file": "packed/tram.glb",
+   "mode": "ao",
+   "library": true,
+   "notIn": [
+    121,
+    362,
+    46
+   ]
+  },
+  {
+   "name": "infill",
+   "file": "packed/infill.glb",
+   "mode": "tint",
+   "lights": "infill.lights.json",
+   "lightmap": "lm/infill",
+   "lampScale": 0.84,
+   "tile": 250
+  },
+  {
+   "name": "lane",
+   "file": "packed/lane.glb",
+   "mode": "auto",
+   "lights": "lane.lights.json",
+   "reflect": "ground",
+   "lightmap": "lm/lane",
+   "lampScale": 3.751,
+   "near": [
+    133,
+    420,
+    120
+   ]
+  },
+  {
+   "name": "people",
+   "file": "packed/people.glb",
+   "mode": "tint",
+   "library": true,
+   "packOptions": "--max=4096",
+   "status": "PROJECTED"
+  },
+  {
+   "name": "stpauls",
+   "file": "packed/stpauls.glb",
+   "mode": "tint",
+   "lights": "stpauls.lights.json",
+   "lightmap": "lm/stpauls",
+   "lampScale": 2.457,
+   "tile": 1000
+  },
+  {
+   "name": "towers",
+   "file": "packed/towers.glb",
+   "mode": "ao",
+   "status": "EXISTING",
+   "tile": 1000
+  },
+  {
+   "name": "midrise",
+   "file": "packed/midrise.glb",
+   "mode": "ao",
+   "status": "EXISTING",
+   "tile": 1000
+  },
+  {
+   "name": "station",
+   "file": "packed/station.glb",
+   "mode": "tint",
+   "lights": "station.lights.json",
+   "status": "EXISTING",
+   "lightmap": "lm/station",
+   "lampScale": 2.458,
+   "notIn": [
+    121,
+    362,
+    46
+   ],
+   "tile": 1000
+  },
+  {
+   "name": "eastbank",
+   "file": "packed/eastbank.glb",
+   "mode": "ao",
+   "reflect": "river",
+   "lights": "eastbank.lights.json",
+   "near": [
+    140,
+    70,
+    265
+   ]
+  },
+  {
+   "name": "works",
+   "file": "packed/works.glb",
+   "mode": "street",
+   "lights": "works.lights.json",
+   "reflect": "both",
+   "near": [
+    0,
+    130,
+    330
+   ],
+   "notIn": [
+    121,
+    362,
+    46
+   ]
+  },
+  {
+   "name": "backdrop2",
+   "file": "packed/backdrop2.glb",
+   "mode": "ao",
+   "lights": "backdrop2.lights.json",
+   "status": "EXISTING"
+  },
+  {
+   "name": "vehicles",
+   "file": "packed/vehicles.glb",
+   "mode": "ao",
+   "library": true,
+   "status": "INVENTED",
+   "lights": "vehicles.lights.json"
+  },
+  {
+   "name": "foliage",
+   "file": "packed/foliage.glb",
+   "mode": "ao",
+   "reflect": "river",
+   "status": "INVENTED"
+  },
+  {
+   "name": "litter",
+   "file": "packed/litter.glb",
+   "mode": "ao",
+   "reflect": "none",
+   "status": "INVENTED",
+   "packOptions": "--max=2048"
+  },
+  {
+   "name": "lawn",
+   "file": "packed/lawn.glb",
+   "mode": "street",
+   "reflect": "none",
+   "status": "INVENTED",
+   "near": [
+    -18,
+    320,
+    275
+   ]
+  }
+ ],
+ "views": {
+  "4": {
+   "eye": [
+    -20.85,
+    367.97,
+    10.2
+   ],
+   "at": [
+    -9.85,
+    329.32,
+    13.7
+   ],
+   "lens": 28
+  },
+  "5": {
+   "eye": [
+    151.861,
+    382.181,
+    13.23
+   ],
+   "at": [
+    141.957,
+    406.224,
+    15.7
+   ],
+   "lens": 28
+  }
+ },
+ "placements": [
+  {
+   "file": "trees.place.json",
+   "lib": "trees",
+   "lod": true,
+   "lodDist": 38,
+   "north": 215,
+   "thinDist": 170
+  },
+  {
+   "file": "trees.place.json",
+   "lib": "trees",
+   "lod": true,
+   "lodDist": 38,
+   "south": 215,
+   "reflect": "none",
+   "thinDist": 170
+  },
+  {
+   "file": "people.place.json",
+   "lib": "people",
+   "reflect": "ground",
+   "mirrorDist": 130,
+   "south": -1000,
+   "north": 240,
+   "near": [
+    20,
+    50,
+    150
+   ]
+  },
+  {
+   "file": "people.place.json",
+   "lib": "people",
+   "reflect": "ground",
+   "mirrorDist": 100,
+   "south": 240,
+   "north": 375,
+   "near": [
+    0,
+    300,
+    240
+   ]
+  },
+  {
+   "file": "people.place.json",
+   "lib": "people",
+   "reflect": "ground",
+   "mirrorDist": 60,
+   "south": 375,
+   "near": [
+    145,
+    395,
+    60
+   ]
+  },
+  {
+   "file": "people_shadow.place.json",
+   "lib": "people",
+   "reflect": "none",
+   "south": -1000,
+   "north": 240,
+   "near": [
+    20,
+    50,
+    150
+   ]
+  },
+  {
+   "file": "people_shadow.place.json",
+   "lib": "people",
+   "reflect": "none",
+   "south": 240,
+   "north": 375,
+   "near": [
+    0,
+    300,
+    240
+   ]
+  },
+  {
+   "file": "people_shadow.place.json",
+   "lib": "people",
+   "reflect": "none",
+   "south": 375,
+   "near": [
+    145,
+    395,
+    60
+   ]
+  },
+  {
+   "file": "eastbank.trees.json",
+   "lib": "trees",
+   "lod": true,
+   "lodDist": 0,
+   "reflect": "river",
+   "near": [
+    140,
+    70,
+    265
+   ]
+  },
+  {
+   "file": "backdrop2.trees.json",
+   "lib": "trees",
+   "lod": true,
+   "lodDist": 0,
+   "reflect": "none"
+  },
+  {
+   "lib": "vehicles",
+   "file": "vehicles.place.json",
+   "reflect": "ground",
+   "near": [
+    20,
+    260,
+    330
+   ],
+   "mirrorDist": 120
+  },
+  {
+   "file": "foliage.place.json",
+   "lib": "trees",
+   "reflect": "none",
+   "lod": true,
+   "lodDist": 0,
+   "thinDist": 1
+  }
+ ],
+ "movers": [
+  {
+   "lib": "tram",
+   "node": "Tram_J",
+   "path": [
+    [
+     -36.493,
+     381.323,
+     8.4
+    ],
+    [
+     -32.138,
+     370.141,
+     8.42
+    ],
+    [
+     -26.696,
+     356.163,
+     8.23
+    ],
+    [
+     -21.253,
+     342.185,
+     8.14
+    ],
+    [
+     -15.81,
+     328.208,
+     8.06
+    ],
+    [
+     -10.368,
+     314.23,
+     7.98
+    ],
+    [
+     -4.925,
+     300.252,
+     7.96
+    ],
+    [
+     0.518,
+     286.274,
+     8.09
+    ],
+    [
+     4.872,
+     275.092,
+     8.37
+    ],
+    [
+     11.403,
+     258.319,
+     8.89
+    ],
+    [
+     16.846,
+     244.341,
+     9.34
+    ],
+    [
+     22.288,
+     230.363,
+     9.77
+    ],
+    [
+     27.731,
+     216.386,
+     10.07
+    ],
+    [
+     33.174,
+     202.408,
+     10.28
+    ],
+    [
+     38.616,
+     188.43,
+     10.33
+    ],
+    [
+     44.059,
+     174.452,
+     10.34
+    ],
+    [
+     51.316,
+     155.815,
+     10.3
+    ],
+    [
+     54.944,
+     146.497,
+     10.31
+    ],
+    [
+     65.83,
+     118.541,
+     10.33
+    ],
+    [
+     76.715,
+     90.586,
+     10.29
+    ],
+    [
+     83.972,
+     71.949,
+     10.3
+    ],
+    [
+     91.954,
+     51.448,
+     10.31
+    ],
+    [
+     94.857,
+     43.994,
+     10.3
+    ],
+    [
+     98.486,
+     34.675,
+     10.24
+    ],
+    [
+     101.388,
+     27.22,
+     10.21
+    ],
+    [
+     103.928,
+     20.697,
+     10.16
+    ],
+    [
+     109.371,
+     6.72,
+     9.97
+    ],
+    [
+     114.814,
+     -7.258,
+     9.89
+    ],
+    [
+     117.354,
+     -13.781,
+     9.86
+    ]
+   ],
+   "s0": 262,
+   "v": 5,
+   "half": 11,
+   "flip": true,
+   "status": "INVENTED",
+   "swapSigns": [
+    "LAMP_led1",
+    "LAMP_led2"
+   ]
+  },
+  {
+   "lib": "tram",
+   "node": "Tram_Old",
+   "path": [
+    [
+     114.195,
+     -15.011,
+     9.86
+    ],
+    [
+     111.655,
+     -8.488,
+     9.89
+    ],
+    [
+     106.212,
+     5.489,
+     9.97
+    ],
+    [
+     100.769,
+     19.467,
+     10.16
+    ],
+    [
+     98.229,
+     25.99,
+     10.21
+    ],
+    [
+     95.327,
+     33.445,
+     10.24
+    ],
+    [
+     91.698,
+     42.763,
+     10.3
+    ],
+    [
+     88.795,
+     50.218,
+     10.31
+    ],
+    [
+     80.813,
+     70.719,
+     10.3
+    ],
+    [
+     73.556,
+     89.356,
+     10.29
+    ],
+    [
+     62.671,
+     117.311,
+     10.33
+    ],
+    [
+     51.785,
+     145.267,
+     10.31
+    ],
+    [
+     48.157,
+     154.585,
+     10.3
+    ],
+    [
+     40.9,
+     173.222,
+     10.34
+    ],
+    [
+     35.457,
+     187.2,
+     10.33
+    ],
+    [
+     30.015,
+     201.178,
+     10.28
+    ],
+    [
+     24.572,
+     215.156,
+     10.07
+    ],
+    [
+     19.129,
+     229.133,
+     9.77
+    ],
+    [
+     13.687,
+     243.111,
+     9.34
+    ],
+    [
+     8.244,
+     257.089,
+     8.89
+    ],
+    [
+     1.713,
+     273.862,
+     8.37
+    ],
+    [
+     -2.641,
+     285.044,
+     8.09
+    ],
+    [
+     -8.084,
+     299.022,
+     7.96
+    ],
+    [
+     -13.527,
+     313,
+     7.98
+    ],
+    [
+     -18.969,
+     326.978,
+     8.06
+    ],
+    [
+     -24.412,
+     340.955,
+     8.14
+    ],
+    [
+     -29.855,
+     354.933,
+     8.23
+    ],
+    [
+     -35.297,
+     368.911,
+     8.42
+    ],
+    [
+     -39.652,
+     380.093,
+     8.4
+    ]
+   ],
+   "s0": 300,
+   "v": 0,
+   "half": 8,
+   "flip": true,
+   "status": "EXISTING"
+  }
+ ],
+ "exposure": [
+  {
+   "p": [
+    136.7,
+    419
+   ],
+   "r": 75,
+   "stops": 0.35
+  }
+ ],
+ "lodCentres": [
+  [
+   -45,
+   36
+  ],
+  [
+   12,
+   43
+  ],
+  [
+   72,
+   78
+  ],
+  [
+   -20.85,
+   367.97
+  ],
+  [
+   151.9,
+   382.2
+  ]
+ ]
+}

@@ -1,0 +1,62 @@
+[
+{
+"name": "shade_bridge",
+"p": [
+49.47,
+146.07,
+9.94
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People on Princes Bridge"
+},
+{
+"name": "shade_prom",
+"p": [
+22.14,
+42.75,
+3.05
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People on the promenade"
+},
+{
+"name": "shade_nbank",
+"p": [
+-20.65,
+133.28,
+2.74
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People on the north bank"
+},
+{
+"name": "shade_swan",
+"p": [
+-10.31,
+305.26,
+7.84
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People on Swanston Street and at tram stop 13"
+},
+{
+"name": "shade_lane",
+"p": [
+140.12,
+412.92,
+13.55
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People in Hosier Lane"
+}
+]

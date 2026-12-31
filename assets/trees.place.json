@@ -1,0 +1,998 @@
+[
+{
+"tree": "plane_a",
+"p": [
+-59.5,
+132.3,
+2.96
+],
+"rot": 1.756,
+"scale": 0.92,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+-68,
+130.6,
+2.99
+],
+"rot": 0.05,
+"scale": 0.86,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+-77.5,
+129,
+3.11
+],
+"rot": 4.914,
+"scale": 1.025,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+-87,
+126.8,
+3.15
+],
+"rot": 1.165,
+"scale": 0.95,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "gum_a",
+"p": [
+-97,
+124.3,
+3.13
+],
+"rot": 3.95,
+"scale": 0.834,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "plane_a",
+"p": [
+-108,
+121.8,
+3.09
+],
+"rot": 1.699,
+"scale": 0.968,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "gum_b",
+"p": [
+-115,
+120.8,
+3.18
+],
+"rot": 1.314,
+"scale": 0.818,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "plane_b",
+"p": [
+-131,
+116.8,
+3.29
+],
+"rot": 0.401,
+"scale": 0.939,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+-143,
+113.8,
+3.29
+],
+"rot": 1.093,
+"scale": 1.142,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "palm_a",
+"p": [
+12.6,
+142.6,
+3.05
+],
+"rot": 1.026,
+"scale": 0.791,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+19.6,
+143.2,
+3.06
+],
+"rot": 4.303,
+"scale": 0.642,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "brushbox_a",
+"p": [
+28.6,
+142.6,
+2.8
+],
+"rot": 5.708,
+"scale": 0.916,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "plane_a",
+"p": [
+-48.6,
+136,
+3.15
+],
+"rot": 3.9,
+"scale": 0.78,
+"status": "INVENTED",
+"label": "London plane"
+},
+{
+"tree": "redgum_a",
+"p": [
+-20.5,
+139.6,
+3.1
+],
+"rot": 6.174,
+"scale": 0.527,
+"status": "INVENTED",
+"label": "River red gum sapling"
+},
+{
+"tree": "redgum_a",
+"p": [
+-18.2,
+140.6,
+3.13
+],
+"rot": 5.388,
+"scale": 0.363,
+"status": "INVENTED",
+"label": "River red gum sapling"
+},
+{
+"tree": "redgum_a",
+"p": [
+6.2,
+141.6,
+3.05
+],
+"rot": 3.9,
+"scale": 0.594,
+"status": "INVENTED",
+"label": "River red gum sapling"
+},
+{
+"tree": "redgum_a",
+"p": [
+8.4,
+141.0,
+2.93
+],
+"rot": 0.236,
+"scale": 0.385,
+"status": "INVENTED",
+"label": "River red gum sapling"
+},
+{
+"tree": "plane_a",
+"p": [
+-47,
+24,
+3.03
+],
+"rot": 3.584,
+"scale": 0.775,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "redgum_a",
+"p": [
+-46.5,
+26.5,
+3.03
+],
+"rot": 6.211,
+"scale": 0.617,
+"status": "INVENTED",
+"label": "River red gum sapling"
+},
+{
+"tree": "plane_c",
+"p": [
+-33.5,
+18.2,
+3.04
+],
+"rot": 5.555,
+"scale": 0.931,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "plane_c",
+"p": [
+-26.6,
+20.5,
+3.03
+],
+"rot": 4.59,
+"scale": 1.049,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+-21.5,
+19.5,
+3.02
+],
+"rot": 0.962,
+"scale": 0.623,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "redgum_a",
+"p": [
+-60.5,
+24.5,
+3.02
+],
+"rot": 5.919,
+"scale": 0.872,
+"status": "EXISTING",
+"label": "River red gum sapling"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+-71,
+23.5,
+3.03
+],
+"rot": 3.127,
+"scale": 0.662,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "plane_c",
+"p": [
+-78,
+22,
+3.03
+],
+"rot": 0.525,
+"scale": 0.892,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "gum_b",
+"p": [
+-86.5,
+20.8,
+3.02
+],
+"rot": 0.047,
+"scale": 0.704,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "plane_a",
+"p": [
+-98,
+16.8,
+3.02
+],
+"rot": 1.279,
+"scale": 0.743,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+-110.5,
+17.6,
+3.04
+],
+"rot": 5.177,
+"scale": 0.69,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "plane_b",
+"p": [
+-122.5,
+12,
+3.03
+],
+"rot": 4.199,
+"scale": 0.654,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+-3.5,
+-6,
+3.36
+],
+"rot": 2.316,
+"scale": 0.808,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+9,
+-27,
+4.08
+],
+"rot": 4.612,
+"scale": 0.711,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+19,
+-33,
+4.19
+],
+"rot": 3.524,
+"scale": 0.817,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+30,
+-37,
+4.63
+],
+"rot": 6.256,
+"scale": 0.759,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+-4.85,
+320.0,
+8.16
+],
+"rot": 1.496,
+"scale": 0.795,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "gum_b",
+"p": [
+-7.77,
+327.45,
+8.19
+],
+"rot": 4.671,
+"scale": 0.712,
+"status": "INVENTED",
+"label": "Spotted gum"
+},
+{
+"tree": "plane_h",
+"p": [
+-12.6,
+340.06,
+8.29
+],
+"rot": 6.032,
+"scale": 0.96,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "plane_n",
+"p": [
+-23.09,
+366.56,
+8.53
+],
+"rot": 5.42,
+"scale": 0.92,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "brushbox_a",
+"p": [
+-26.1,
+374.51,
+8.59
+],
+"rot": 0.348,
+"scale": 0.82,
+"status": "INVENTED",
+"label": "Brush box"
+},
+{
+"tree": "plane_a",
+"p": [
+-29.11,
+381.92,
+8.62
+],
+"rot": 4.682,
+"scale": 0.843,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "gum_b",
+"p": [
+-31.75,
+388.94,
+8.63
+],
+"rot": 4.511,
+"scale": 0.738,
+"status": "INVENTED",
+"label": "Spotted gum"
+},
+{
+"tree": "plane_a",
+"p": [
+-34.58,
+395.89,
+8.62
+],
+"rot": 4.288,
+"scale": 0.772,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+-45.32,
+373.96,
+8.6
+],
+"rot": 1.766,
+"scale": 0.938,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "plane_b",
+"p": [
+-50.43,
+386.46,
+8.67
+],
+"rot": 0.077,
+"scale": 0.64,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "brushbox_a",
+"p": [
+-7,
+366,
+9.16
+],
+"rot": 0.982,
+"scale": 0.728,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "plane_a",
+"p": [
+-55.5,
+408,
+8.39
+],
+"rot": 4.074,
+"scale": 0.742,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+-41,
+415,
+8.47
+],
+"rot": 2.714,
+"scale": 0.725,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "palm_a",
+"p": [
+125.8,
+27,
+3.28
+],
+"rot": 2.171,
+"scale": 0.717,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+134.5,
+30.6,
+3.05
+],
+"rot": 4.615,
+"scale": 0.798,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+131,
+21.5,
+3.55
+],
+"rot": 3.1,
+"scale": 0.684,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+140,
+16,
+4.51
+],
+"rot": 4.68,
+"scale": 0.823,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+138,
+10.5,
+6.2
+],
+"rot": 4.826,
+"scale": 0.746,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+138.5,
+-4.4,
+9.5
+],
+"rot": 3.837,
+"scale": 0.717,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+148,
+-12,
+6.2
+],
+"rot": 5.2,
+"scale": 0.683,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+161.5,
+-36.5,
+9.2
+],
+"rot": 2.082,
+"scale": 0.75,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+173,
+-20.6,
+3.8
+],
+"rot": 0.093,
+"scale": 0.668,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+207.5,
+-32,
+3.6
+],
+"rot": 0.041,
+"scale": 0.723,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "gum_a",
+"p": [
+133,
+3,
+9.2
+],
+"rot": 2.129,
+"scale": 0.743,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+142.5,
+31,
+2.79
+],
+"rot": 4.25,
+"scale": 0.615,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "gum_b",
+"p": [
+162,
+-16,
+4.6
+],
+"rot": 3.584,
+"scale": 0.825,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "plane_a",
+"p": [
+175,
+-37,
+5.2
+],
+"rot": 0.839,
+"scale": 0.922,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+188,
+-42,
+3.8
+],
+"rot": 2.3,
+"scale": 0.884,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+203,
+-46,
+3.2
+],
+"rot": 3.881,
+"scale": 0.923,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "gum_b",
+"p": [
+152,
+22,
+2.92
+],
+"rot": 3.84,
+"scale": 0.601,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+222,
+2,
+2.75
+],
+"rot": 6.088,
+"scale": 0.852,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "plane_a",
+"p": [
+233,
+3,
+2.54
+],
+"rot": 4.569,
+"scale": 0.741,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+191,
+24,
+2.89
+],
+"rot": 3.282,
+"scale": 0.731,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "brushbox_a",
+"p": [
+177.5,
+50.5,
+2.06
+],
+"rot": 2.714,
+"scale": 0.61,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "redgum_a",
+"p": [
+135,
+55.5,
+2.68
+],
+"rot": 4.251,
+"scale": 0.835,
+"status": "INVENTED",
+"label": "River red gum sapling"
+},
+{
+"tree": "redgum_a",
+"p": [
+152,
+57,
+2.58
+],
+"rot": 5.196,
+"scale": 0.713,
+"status": "INVENTED",
+"label": "River red gum sapling"
+},
+{
+"tree": "plane_a",
+"p": [
+94.3,
+8.2,
+9.91
+],
+"rot": 4.755,
+"scale": 0.669,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+95,
+-20,
+9.8
+],
+"rot": 4.04,
+"scale": 0.985,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "plane_a",
+"p": [
+98,
+-29,
+9.5
+],
+"rot": 5.755,
+"scale": 0.743,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "gum_b",
+"p": [
+134,
+189,
+8.2
+],
+"rot": 5.79,
+"scale": 0.657,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_a",
+"p": [
+147,
+192,
+7.9
+],
+"rot": 0.879,
+"scale": 0.63,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "gum_b",
+"p": [
+160,
+194,
+7.6
+],
+"rot": 4.309,
+"scale": 0.683,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_a",
+"p": [
+174,
+195,
+7.2
+],
+"rot": 3.138,
+"scale": 0.646,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+116,
+179.5,
+8.93
+],
+"rot": 1.318,
+"scale": 0.62,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "plane_c",
+"p": [
+145,
+174.5,
+7.63
+],
+"rot": 2.506,
+"scale": 0.856,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "plane_c",
+"p": [
+92,
+147.8,
+2.41
+],
+"rot": 4.524,
+"scale": 0.823,
+"status": "EXISTING",
+"label": "London plane, young"
+},
+{
+"tree": "plane_a",
+"p": [
+135,
+152,
+2.44
+],
+"rot": 3.523,
+"scale": 0.746,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "brushbox_a",
+"p": [
+87.5,
+234,
+12.9
+],
+"rot": 2.547,
+"scale": 0.567,
+"status": "INVENTED",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+66,
+223.5,
+12.5
+],
+"rot": 4.832,
+"scale": 0.513,
+"status": "INVENTED",
+"label": "Brush box"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+114,
+213.5,
+12.82
+],
+"rot": 4.59,
+"scale": 0.501,
+"status": "INVENTED",
+"label": "Jacaranda"
+}
+]

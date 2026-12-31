@@ -1,0 +1,962 @@
+[
+{
+"tree": "plane_a",
+"p": [
+-140.86,
+626.93,
+10.67
+],
+"rot": 4.99,
+"scale": 1.012,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_b",
+"p": [
+-125.42,
+630.83,
+10.66
+],
+"rot": 0.27,
+"scale": 0.897,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-116.44,
+613.4,
+10.6
+],
+"rot": 3.8,
+"scale": 0.625,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-131.54,
+605.34,
+10.59
+],
+"rot": 4.0,
+"scale": 1.012,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-114.47,
+603.44,
+10.56
+],
+"rot": 3.91,
+"scale": 0.938,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-126.36,
+592.66,
+10.54
+],
+"rot": 0.33,
+"scale": 0.804,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-106.06,
+584.71,
+10.49
+],
+"rot": 4.77,
+"scale": 0.836,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_c",
+"p": [
+-120.44,
+575.64,
+10.48
+],
+"rot": 2.64,
+"scale": 0.942,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-116.35,
+563.82,
+10.44
+],
+"rot": 2.89,
+"scale": 0.689,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_b",
+"p": [
+-109.76,
+549.75,
+10.36
+],
+"rot": 1.37,
+"scale": 0.639,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_c",
+"p": [
+-91.79,
+553.79,
+10.35
+],
+"rot": 4.37,
+"scale": 1.41,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-105.75,
+535.97,
+10.29
+],
+"rot": 5.04,
+"scale": 0.849,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_b",
+"p": [
+-101.68,
+522.84,
+10.22
+],
+"rot": 2.67,
+"scale": 0.897,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-83.15,
+475.55,
+9.47
+],
+"rot": 5.88,
+"scale": 0.798,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_c",
+"p": [
+-65.68,
+477.02,
+9.38
+],
+"rot": 6.08,
+"scale": 0.924,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-60.57,
+418.49,
+8.61
+],
+"rot": 2.91,
+"scale": 0.69,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-64.41,
+428.28,
+8.68
+],
+"rot": 5.9,
+"scale": 0.587,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-67.61,
+436.45,
+8.8
+],
+"rot": 4.19,
+"scale": 0.735,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_c",
+"p": [
+-71.44,
+446.22,
+8.94
+],
+"rot": 3.54,
+"scale": 0.862,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-75.63,
+456.9,
+9.1
+],
+"rot": 5.1,
+"scale": 0.664,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+-79.16,
+465.91,
+9.28
+],
+"rot": 2.97,
+"scale": 0.665,
+"status": "EXISTING",
+"label": "London plane, Swanston Street"
+},
+{
+"tree": "plane_a",
+"p": [
+230.1,
+-39.1,
+3.5
+],
+"rot": 0.43,
+"scale": 1.172,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+254.1,
+-45.7,
+3.36
+],
+"rot": 5.41,
+"scale": 1.104,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "palm_a",
+"p": [
+195.3,
+-46.3,
+5.78
+],
+"rot": 4.31,
+"scale": 1.628,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "plane_b",
+"p": [
+210.3,
+-50.5,
+3.73
+],
+"rot": 3.96,
+"scale": 1.141,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+276.9,
+-50.5,
+3.5
+],
+"rot": 4.49,
+"scale": 0.875,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+220.5,
+-51.7,
+3.62
+],
+"rot": 0.31,
+"scale": 1.141,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+230.1,
+-55.3,
+3.43
+],
+"rot": 0.98,
+"scale": 1.288,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+261.3,
+-55.9,
+3.5
+],
+"rot": 1.28,
+"scale": 1.288,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+78.9,
+-59.5,
+9.01
+],
+"rot": 2.01,
+"scale": 0.368,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+242.7,
+-60.7,
+3.16
+],
+"rot": 3.43,
+"scale": 1.215,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "brushbox_a",
+"p": [
+169.5,
+-70.9,
+2.18
+],
+"rot": 0.98,
+"scale": 0.687,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "plane_a",
+"p": [
+297.3,
+-72.1,
+3.8
+],
+"rot": 0.52,
+"scale": 1.288,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+228.3,
+-78.1,
+2.82
+],
+"rot": 3.08,
+"scale": 0.728,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+216.9,
+-79.3,
+4.51
+],
+"rot": 2.44,
+"scale": 0.687,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+205.5,
+-79.9,
+5.73
+],
+"rot": 3.86,
+"scale": 0.748,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+314.1,
+-79.9,
+3.87
+],
+"rot": 4.29,
+"scale": 1.233,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "palm_a",
+"p": [
+239.7,
+-83.5,
+4.68
+],
+"rot": 1.23,
+"scale": 1.628,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "brushbox_a",
+"p": [
+63.9,
+-85.9,
+5.07
+],
+"rot": 2.91,
+"scale": 0.835,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "plane_a",
+"p": [
+252.9,
+-87.1,
+4.79
+],
+"rot": 4.99,
+"scale": 0.626,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "palm_a",
+"p": [
+247.5,
+-89.5,
+4.92
+],
+"rot": 5.1,
+"scale": 1.628,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "plane_b",
+"p": [
+264.9,
+-90.7,
+4.65
+],
+"rot": 0.96,
+"scale": 0.625,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "palm_a",
+"p": [
+237.9,
+-94.3,
+5.14
+],
+"rot": 4.3,
+"scale": 1.628,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "plane_a",
+"p": [
+296.1,
+-96.7,
+3.63
+],
+"rot": 1.51,
+"scale": 0.699,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+123.3,
+-98.5,
+9.6
+],
+"rot": 2.34,
+"scale": 0.859,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "brushbox_a",
+"p": [
+312.3,
+-99.1,
+4.1
+],
+"rot": 3.72,
+"scale": 0.991,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "plane_b",
+"p": [
+225.3,
+-103.9,
+6.87
+],
+"rot": 4.67,
+"scale": 0.913,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "palm_a",
+"p": [
+282.9,
+-103.9,
+4.36
+],
+"rot": 3.22,
+"scale": 1.628,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "plane_a",
+"p": [
+329.7,
+-104.5,
+3.8
+],
+"rot": 6.19,
+"scale": 1.123,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+182.1,
+-108.1,
+8.45
+],
+"rot": 4.96,
+"scale": 1.141,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "palm_a",
+"p": [
+191.7,
+-108.1,
+7.64
+],
+"rot": 1.91,
+"scale": 1.628,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "plane_a",
+"p": [
+126.9,
+-111.1,
+9.25
+],
+"rot": 5.52,
+"scale": 0.963,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+62.1,
+-114.1,
+7.91
+],
+"rot": 5.76,
+"scale": 0.515,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+262.5,
+-115.9,
+5.98
+],
+"rot": 3.83,
+"scale": 0.875,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+311.7,
+-116.5,
+4.51
+],
+"rot": 4.44,
+"scale": 0.583,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+329.7,
+-118.9,
+4.01
+],
+"rot": 0.61,
+"scale": 0.589,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+209.1,
+-120.7,
+7.67
+],
+"rot": 2.85,
+"scale": 0.973,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "brushbox_a",
+"p": [
+289.5,
+-120.7,
+5.37
+],
+"rot": 1.02,
+"scale": 0.887,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "plane_a",
+"p": [
+186.3,
+-121.9,
+8.1
+],
+"rot": 3.67,
+"scale": 0.951,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+130.5,
+-122.5,
+9.25
+],
+"rot": 1.33,
+"scale": 0.918,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "brushbox_a",
+"p": [
+251.1,
+-123.7,
+5.52
+],
+"rot": 1.87,
+"scale": 0.591,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "plane_a",
+"p": [
+264.3,
+-124.9,
+5.32
+],
+"rot": 4.26,
+"scale": 1.117,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+305.1,
+-125.5,
+4.65
+],
+"rot": 0.46,
+"scale": 1.067,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+175.5,
+-126.7,
+8.9
+],
+"rot": 4.54,
+"scale": 1.033,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+188.7,
+-132.7,
+8.9
+],
+"rot": 3.0,
+"scale": 1.025,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "brushbox_a",
+"p": [
+147.3,
+-133.3,
+8.9
+],
+"rot": 3.85,
+"scale": 0.87,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+225.3,
+-139.9,
+7.6
+],
+"rot": 5.41,
+"scale": 0.783,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+312.9,
+-139.9,
+5.36
+],
+"rot": 4.92,
+"scale": 0.765,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+143.04,
+-19.15,
+9.65
+],
+"rot": 3.36,
+"scale": 1.006,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "plane_a",
+"p": [
+146.4,
+-29.0,
+9.65
+],
+"rot": 4.16,
+"scale": 0.803,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+149.79,
+-39.07,
+9.65
+],
+"rot": 5.11,
+"scale": 0.622,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+153.09,
+-48.97,
+9.65
+],
+"rot": 0.75,
+"scale": 0.684,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+156.39,
+-58.87,
+9.6
+],
+"rot": 4.93,
+"scale": 0.748,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+159.69,
+-68.77,
+9.6
+],
+"rot": 5.76,
+"scale": 0.82,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+162.72,
+-76.98,
+9.6
+],
+"rot": 5.68,
+"scale": 0.726,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+166.33,
+-86.63,
+9.25
+],
+"rot": 1.24,
+"scale": 0.764,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+169.95,
+-96.27,
+9.25
+],
+"rot": 1.65,
+"scale": 0.627,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "palm_a",
+"p": [
+174.09,
+-107.97,
+9.25
+],
+"rot": 2.27,
+"scale": 1.082,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+134,
+-24,
+9.65
+],
+"rot": 0.05,
+"scale": 1.008,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "palm_a",
+"p": [
+141,
+-46,
+9.65
+],
+"rot": 0.12,
+"scale": 1.008,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+}
+]

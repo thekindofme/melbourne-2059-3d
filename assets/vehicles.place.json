@@ -1,0 +1,98 @@
+[
+{
+"name": "North_near",
+"p": [
+61.808,
+110.537,
+10.313
+],
+"rot": 0,
+"pitch": 0,
+"vel": [
+-2.88,
+7.46
+],
+"status": "INVENTED",
+"label": "Northbound traffic"
+},
+{
+"name": "Queue_north",
+"p": [
+12.721,
+226.96,
+9.744
+],
+"rot": 0,
+"pitch": 0,
+"vel": [
+-0.0,
+0.0
+],
+"status": "INVENTED",
+"label": "Queue at Flinders Street"
+},
+{
+"name": "South",
+"p": [
+35.498,
+217.264,
+10.082
+],
+"rot": 0,
+"pitch": 0,
+"vel": [
+3.08,
+-7.92
+],
+"status": "INVENTED",
+"label": "Southbound traffic, with the electric bus of route B4"
+},
+{
+"name": "Bridge_south",
+"p": [
+88.882,
+69.568,
+10.293
+],
+"rot": 0,
+"pitch": 0,
+"vel": [
+-2.93,
+7.44
+],
+"status": "INVENTED",
+"label": "Traffic on the bridge"
+},
+{
+"name": "Flinders_east",
+"p": [
+-9.749,
+294.349,
+7.884
+],
+"rot": 0,
+"pitch": 0,
+"vel": [
+6.51,
+2.57
+],
+"status": "INVENTED",
+"label": "Flinders Street, eastbound"
+},
+{
+"name": "Flinders_west",
+"p": [
+18.681,
+292.707,
+8.364
+],
+"rot": 0,
+"pitch": 0,
+"vel": [
+-5.58,
+-2.21
+],
+"status": "INVENTED",
+"label": "Flinders Street, westbound"
+}
+]

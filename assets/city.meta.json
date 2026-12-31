@@ -1,0 +1,90 @@
+{
+ "files": {
+  "city.glb": "everything north of y=60 (city side)",
+  "city_south.glb": "south bank, y<60",
+  "city_far.glb": "about 290 k triangle version of city.glb with one 2048 atlas, for reflection passes only; no south bank"
+ },
+ "colour_0": {
+  "r": "sky visibility",
+  "g": "visibility of the WSW horizon band",
+  "b": "random per-building id",
+  "a": "facade flag"
+ },
+ "base_colour_alpha": "glass mask: 255 glass, 0 solid (alphaMode OPAQUE). Always 0 on Federation Square.",
+ "materials": {
+  "CITY_atlas0..3": "city.glb, roughness .85, metal 0; use base colour alpha for glass gloss and lit windows",
+  "CITY_atlas0 in city_south.glb and city_far.glb": "same material name, different texture"
+ },
+ "cut_planes": [
+  {
+   "note": "viaduct side, northbank.glb",
+   "x": [
+    -230,
+    -23.6
+   ],
+   "z_min": 9.75
+  },
+  {
+   "note": "concourse side, northbank.glb",
+   "x": [
+    -23.6,
+    38
+   ],
+   "z_min": 13.02
+  },
+  {
+   "note": "lane.glb shells",
+   "lane_x": [
+    -9,
+    12
+   ],
+   "lane_s": [
+    1,
+    111
+   ]
+  },
+  {
+   "note": "corner block west of Swanston St replaced by swanston.glb and future.glb",
+   "poly": [
+    [
+     -66,
+     269
+    ],
+    [
+     -8,
+     291
+    ],
+    [
+     -22,
+     328
+    ],
+    [
+     -30,
+     346
+    ],
+    [
+     -88,
+     324
+    ]
+   ]
+  },
+  {
+   "note": "rebuilt dome",
+   "centre": [
+    -29.68,
+    250.89
+   ],
+   "radius": 8.95,
+   "z_min": 26.45
+  }
+ ],
+ "already_clipped": [
+  "future.clip.json (grown 1.6 m)",
+  "infill.clip.json"
+ ],
+ "rebuilt": [
+  "station dome, lantern, two corner domes",
+  "masts of 120 and 101 Collins St",
+  "stone wall patch on the north face of the north-west tower of St Paul's"
+ ]
+}

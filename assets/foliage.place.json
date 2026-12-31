@@ -1,0 +1,13426 @@
+[
+{
+"tree": "shrub_c",
+"p": [
+-57.14,
+313.59,
+51.71
+],
+"rot": 1.45,
+"scale": [
+0.41,
+0.45,
+0.45
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-57.23,
+314.08,
+51.64
+],
+"rot": 3.4,
+"scale": [
+1.26,
+0.99,
+0.79
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-58.13,
+315.72,
+51.69
+],
+"rot": 5.83,
+"scale": [
+0.65,
+0.62,
+0.65
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-57.67,
+316.26,
+51.67
+],
+"rot": 5.53,
+"scale": [
+1.01,
+0.77,
+1.0
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-58.44,
+317.52,
+51.7
+],
+"rot": 1.38,
+"scale": [
+0.75,
+0.59,
+0.6
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-59.53,
+319.3,
+51.72
+],
+"rot": 0.13,
+"scale": [
+0.37,
+0.42,
+0.52
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-60.01,
+320.28,
+51.03
+],
+"rot": 4.9,
+"scale": [
+0.32,
+0.33,
+0.29
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-60.26,
+321.84,
+51.72
+],
+"rot": 5.69,
+"scale": [
+0.47,
+0.43,
+0.48
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-60.24,
+322.04,
+51.01
+],
+"rot": 5.03,
+"scale": [
+0.71,
+0.54,
+0.58
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-61.09,
+323.91,
+51.02
+],
+"rot": 3.87,
+"scale": [
+0.45,
+0.43,
+0.51
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-61.86,
+326.01,
+51.68
+],
+"rot": 2.54,
+"scale": [
+0.92,
+0.74,
+0.63
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-62.37,
+327.37,
+51.77
+],
+"rot": 5.6,
+"scale": [
+0.93,
+0.73,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-62.15,
+328.17,
+51.72
+],
+"rot": 4.32,
+"scale": [
+0.37,
+0.41,
+0.34
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-62.75,
+328.82,
+51.7
+],
+"rot": 4.91,
+"scale": [
+0.57,
+0.44,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-62.86,
+328.88,
+51.04
+],
+"rot": 3.28,
+"scale": [
+0.37,
+0.28,
+0.25
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-63.57,
+329.56,
+51.63
+],
+"rot": 4.99,
+"scale": [
+1.27,
+0.98,
+1.04
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-64.03,
+332.32,
+51.73
+],
+"rot": 0.04,
+"scale": [
+0.32,
+0.36,
+0.33
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-64.01,
+332.27,
+51.01
+],
+"rot": 4.89,
+"scale": [
+0.45,
+0.54,
+0.64
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-64.79,
+332.76,
+51.7
+],
+"rot": 4.73,
+"scale": [
+0.6,
+0.51,
+0.48
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-65.12,
+333.86,
+51.68
+],
+"rot": 0.35,
+"scale": [
+0.63,
+0.74,
+0.68
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-66.73,
+307.1,
+50.03
+],
+"rot": 0.04,
+"scale": [
+0.89,
+0.76,
+0.77
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-59.82,
+309.76,
+50.04
+],
+"rot": 4.96,
+"scale": [
+0.51,
+0.61,
+0.51
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-67.98,
+307.69,
+51.67
+],
+"rot": 4.98,
+"scale": [
+0.64,
+0.68,
+0.65
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-67.34,
+308.19,
+51.71
+],
+"rot": 2.74,
+"scale": [
+0.42,
+0.44,
+0.56
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-65.62,
+309.04,
+51.66
+],
+"rot": 3.55,
+"scale": [
+0.76,
+0.78,
+0.86
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-65.51,
+308.95,
+51.69
+],
+"rot": 3.64,
+"scale": [
+0.46,
+0.58,
+0.68
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-64.36,
+309.69,
+51.72
+],
+"rot": 0.24,
+"scale": [
+0.33,
+0.33,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-63.62,
+309.58,
+51.73
+],
+"rot": 3.56,
+"scale": [
+0.3,
+0.31,
+0.28
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-63.37,
+308.88,
+51.03
+],
+"rot": 3.83,
+"scale": [
+0.35,
+0.37,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-61.86,
+310.03,
+51.7
+],
+"rot": 0.36,
+"scale": [
+0.67,
+0.5,
+0.51
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-61.04,
+310.11,
+51.77
+],
+"rot": 1.62,
+"scale": [
+0.47,
+0.52,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-59.4,
+310.74,
+51.64
+],
+"rot": 4.81,
+"scale": [
+1.27,
+0.94,
+0.85
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-58.92,
+310.83,
+51.68
+],
+"rot": 2.73,
+"scale": [
+0.81,
+0.62,
+0.66
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-57.54,
+311.48,
+51.65
+],
+"rot": 5.64,
+"scale": [
+1.14,
+0.88,
+1.09
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_e",
+"p": [
+-58.57,
+312.95,
+51.28
+],
+"rot": 2.2,
+"scale": [
+0.89,
+0.85,
+0.69
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_f",
+"p": [
+-66.53,
+310.47,
+50.98
+],
+"rot": 5.66,
+"scale": [
+1.1,
+1.02,
+1.13
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_c",
+"p": [
+-41.06,
+320.08,
+40.16
+],
+"rot": 2.86,
+"scale": [
+0.44,
+0.44,
+0.55
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-41.66,
+320.97,
+40.13
+],
+"rot": 0.48,
+"scale": [
+0.79,
+0.62,
+0.75
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-42.06,
+322.33,
+40.17
+],
+"rot": 3.41,
+"scale": [
+0.35,
+0.43,
+0.39
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-42.06,
+322.89,
+40.22
+],
+"rot": 6.08,
+"scale": [
+0.41,
+0.48,
+0.58
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-42.03,
+322.95,
+39.48
+],
+"rot": 4.7,
+"scale": [
+0.32,
+0.38,
+0.49
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-42.62,
+323.83,
+40.1
+],
+"rot": 1.49,
+"scale": [
+1.05,
+0.84,
+0.8
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-43.19,
+325.89,
+39.47
+],
+"rot": 5.05,
+"scale": [
+0.52,
+0.44,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-43.9,
+327.64,
+40.15
+],
+"rot": 0.29,
+"scale": [
+0.74,
+0.59,
+0.74
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-44.93,
+329.61,
+40.17
+],
+"rot": 3.39,
+"scale": [
+0.51,
+0.48,
+0.46
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-44.88,
+329.79,
+39.48
+],
+"rot": 5.59,
+"scale": [
+0.44,
+0.37,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-45.5,
+332.85,
+39.49
+],
+"rot": 0.01,
+"scale": [
+0.34,
+0.31,
+0.33
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-45.73,
+333.79,
+40.07
+],
+"rot": 2.71,
+"scale": [
+1.35,
+1.04,
+1.02
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-46.63,
+334.15,
+40.19
+],
+"rot": 2.25,
+"scale": [
+0.25,
+0.23,
+0.27
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-47.03,
+336.27,
+40.18
+],
+"rot": 1.9,
+"scale": [
+0.38,
+0.37,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-47.85,
+338.51,
+40.23
+],
+"rot": 5.29,
+"scale": [
+0.6,
+0.71,
+0.87
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-48.24,
+338.83,
+40.17
+],
+"rot": 3.24,
+"scale": [
+0.39,
+0.45,
+0.43
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-48.37,
+340.19,
+40.23
+],
+"rot": 4.92,
+"scale": [
+0.72,
+0.58,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-52.25,
+313.41,
+38.48
+],
+"rot": 5.82,
+"scale": [
+0.86,
+0.72,
+0.77
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-46.53,
+315.74,
+38.49
+],
+"rot": 0.67,
+"scale": [
+0.67,
+0.66,
+0.81
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-54.62,
+313.56,
+40.15
+],
+"rot": 3.93,
+"scale": [
+0.66,
+0.54,
+0.45
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-53.85,
+313.89,
+40.08
+],
+"rot": 5.83,
+"scale": [
+0.92,
+0.97,
+0.83
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-53.64,
+314.34,
+40.19
+],
+"rot": 5.02,
+"scale": [
+0.36,
+0.27,
+0.33
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-53.36,
+313.34,
+39.47
+],
+"rot": 5.38,
+"scale": [
+0.4,
+0.42,
+0.36
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-52.68,
+314.55,
+40.17
+],
+"rot": 4.02,
+"scale": [
+0.33,
+0.38,
+0.4
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-51.39,
+314.93,
+40.19
+],
+"rot": 0.23,
+"scale": [
+0.38,
+0.3,
+0.29
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-50.43,
+315.18,
+40.08
+],
+"rot": 2.06,
+"scale": [
+0.89,
+1.01,
+1.06
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-48.75,
+315.76,
+40.1
+],
+"rot": 3.28,
+"scale": [
+0.72,
+0.79,
+0.92
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-48.66,
+315.32,
+39.47
+],
+"rot": 6.21,
+"scale": [
+0.55,
+0.5,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-48.19,
+315.73,
+40.19
+],
+"rot": 3.56,
+"scale": [
+0.34,
+0.28,
+0.25
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-47.4,
+316.45,
+40.22
+],
+"rot": 5.87,
+"scale": [
+0.65,
+0.68,
+0.8
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-46.66,
+316.42,
+40.13
+],
+"rot": 5.96,
+"scale": [
+0.66,
+0.65,
+0.66
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-46.17,
+316.95,
+40.11
+],
+"rot": 3.07,
+"scale": [
+0.7,
+0.66,
+0.63
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-45.08,
+317.13,
+40.14
+],
+"rot": 1.95,
+"scale": [
+0.72,
+0.55,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-44.85,
+316.72,
+39.49
+],
+"rot": 5.2,
+"scale": [
+0.35,
+0.29,
+0.3
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-43.76,
+317.36,
+40.14
+],
+"rot": 2.56,
+"scale": [
+0.54,
+0.55,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-43.57,
+317.1,
+39.46
+],
+"rot": 5.69,
+"scale": [
+0.46,
+0.55,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-42.97,
+317.58,
+40.17
+],
+"rot": 4.41,
+"scale": [
+0.35,
+0.41,
+0.37
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-42.75,
+317.47,
+39.47
+],
+"rot": 5.03,
+"scale": [
+0.56,
+0.42,
+0.38
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-41.26,
+318.54,
+40.15
+],
+"rot": 5.29,
+"scale": [
+0.69,
+0.56,
+0.65
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-40.47,
+318.78,
+40.12
+],
+"rot": 5.71,
+"scale": [
+0.79,
+0.63,
+0.69
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_e",
+"p": [
+-42.87,
+319.89,
+39.18
+],
+"rot": 2.32,
+"scale": [
+1.06,
+0.99,
+0.85
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_e",
+"p": [
+-53.31,
+316.39,
+39.51
+],
+"rot": 0.86,
+"scale": [
+0.64,
+0.74,
+0.68
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_b",
+"p": [
+-77.73,
+283.88,
+32.41
+],
+"rot": 2.26,
+"scale": [
+0.56,
+0.64,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-76.45,
+284.3,
+32.46
+],
+"rot": 1.61,
+"scale": [
+0.68,
+0.51,
+0.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-75.51,
+284.98,
+32.52
+],
+"rot": 6.04,
+"scale": [
+1.05,
+0.83,
+0.98
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-75.24,
+284.3,
+31.78
+],
+"rot": 2.52,
+"scale": [
+0.33,
+0.33,
+0.33
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-74.82,
+284.76,
+32.41
+],
+"rot": 6.19,
+"scale": [
+0.94,
+0.76,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-74.27,
+285.43,
+32.48
+],
+"rot": 2.21,
+"scale": [
+0.35,
+0.39,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-73.39,
+285.52,
+32.47
+],
+"rot": 1.25,
+"scale": [
+0.44,
+0.41,
+0.34
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-71.59,
+286.05,
+32.39
+],
+"rot": 5.31,
+"scale": [
+1.17,
+0.98,
+0.97
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-71.65,
+285.54,
+31.76
+],
+"rot": 0.55,
+"scale": [
+0.59,
+0.54,
+0.46
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-70.73,
+286.08,
+31.78
+],
+"rot": 5.33,
+"scale": [
+0.41,
+0.36,
+0.34
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-68.95,
+287.04,
+32.43
+],
+"rot": 4.69,
+"scale": [
+0.65,
+0.57,
+0.7
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-68.09,
+287.37,
+32.46
+],
+"rot": 1.12,
+"scale": [
+0.65,
+0.54,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-67.3,
+287.97,
+32.36
+],
+"rot": 4.53,
+"scale": [
+1.37,
+1.17,
+1.33
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-64.9,
+288.53,
+32.4
+],
+"rot": 2.38,
+"scale": [
+0.96,
+0.95,
+1.15
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-155.89,
+365.72,
+27.97
+],
+"rot": 5.77,
+"scale": [
+0.72,
+0.87,
+0.94
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-154.05,
+365.59,
+27.96
+],
+"rot": 1.99,
+"scale": [
+1.18,
+0.91,
+0.93
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-153.04,
+366.07,
+28.08
+],
+"rot": 1.68,
+"scale": [
+0.32,
+0.38,
+0.32
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-152.02,
+366.3,
+28.01
+],
+"rot": 6.24,
+"scale": [
+0.88,
+0.68,
+0.66
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-151.67,
+366.82,
+27.96
+],
+"rot": 3.13,
+"scale": [
+0.83,
+1.02,
+1.12
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-149.78,
+367.35,
+28.06
+],
+"rot": 4.9,
+"scale": [
+0.46,
+0.39,
+0.52
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-148.48,
+367.23,
+27.38
+],
+"rot": 4.59,
+"scale": [
+0.34,
+0.32,
+0.4
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-148.12,
+368.41,
+28.07
+],
+"rot": 1.73,
+"scale": [
+0.45,
+0.44,
+0.39
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-147.05,
+368.7,
+28.02
+],
+"rot": 5.31,
+"scale": [
+0.46,
+0.57,
+0.74
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-146.84,
+367.83,
+27.38
+],
+"rot": 0.14,
+"scale": [
+0.4,
+0.38,
+0.33
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-143.78,
+370.11,
+28.01
+],
+"rot": 3.12,
+"scale": [
+0.87,
+0.68,
+0.73
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-141.65,
+369.84,
+27.37
+],
+"rot": 5.15,
+"scale": [
+0.4,
+0.42,
+0.52
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-139.84,
+371.08,
+27.95
+],
+"rot": 4.1,
+"scale": [
+1.56,
+1.25,
+1.12
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-139.07,
+371.41,
+28.05
+],
+"rot": 4.01,
+"scale": [
+0.5,
+0.59,
+0.69
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_e",
+"p": [
+-153.91,
+368.23,
+27.08
+],
+"rot": 0.3,
+"scale": [
+0.97,
+0.97,
+1.02
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_f",
+"p": [
+-147.34,
+370.59,
+27.42
+],
+"rot": 6.01,
+"scale": [
+1.74,
+1.58,
+1.5
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_e",
+"p": [
+-142.6,
+372.51,
+27.47
+],
+"rot": 4.09,
+"scale": [
+0.93,
+1.0,
+1.03
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_d",
+"p": [
+-170.97,
+405.92,
+90.53
+],
+"rot": 2.44,
+"scale": [
+0.58,
+0.56,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-170.82,
+405.65,
+89.77
+],
+"rot": 4.19,
+"scale": [
+0.49,
+0.49,
+0.64
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-169.72,
+406.48,
+90.47
+],
+"rot": 0.14,
+"scale": [
+0.48,
+0.43,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-169.16,
+407.11,
+90.52
+],
+"rot": 2.17,
+"scale": [
+0.73,
+0.61,
+0.76
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-168.92,
+406.43,
+89.77
+],
+"rot": 5.81,
+"scale": [
+0.62,
+0.51,
+0.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-168.17,
+406.97,
+90.53
+],
+"rot": 4.97,
+"scale": [
+0.47,
+0.51,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-167.05,
+407.69,
+90.46
+],
+"rot": 0.72,
+"scale": [
+0.5,
+0.53,
+0.62
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-166.0,
+408.03,
+90.44
+],
+"rot": 0.11,
+"scale": [
+0.75,
+0.61,
+0.68
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-165.97,
+407.55,
+89.77
+],
+"rot": 3.16,
+"scale": [
+0.35,
+0.42,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-165.13,
+408.67,
+90.48
+],
+"rot": 1.31,
+"scale": [
+0.48,
+0.37,
+0.32
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-163.98,
+408.88,
+90.47
+],
+"rot": 0.02,
+"scale": [
+0.28,
+0.34,
+0.38
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-163.87,
+408.51,
+89.78
+],
+"rot": 4.09,
+"scale": [
+0.47,
+0.36,
+0.33
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-163.23,
+409.0,
+90.46
+],
+"rot": 3.49,
+"scale": [
+0.47,
+0.51,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-162.17,
+409.68,
+90.46
+],
+"rot": 2.92,
+"scale": [
+0.57,
+0.48,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-161.48,
+410.12,
+90.45
+],
+"rot": 0.35,
+"scale": [
+0.46,
+0.53,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-160.15,
+410.7,
+90.52
+],
+"rot": 3.05,
+"scale": [
+0.83,
+0.79,
+1.0
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-159.94,
+409.91,
+89.78
+],
+"rot": 0.41,
+"scale": [
+0.35,
+0.4,
+0.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-159.46,
+410.59,
+90.53
+],
+"rot": 5.56,
+"scale": [
+0.67,
+0.53,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-159.39,
+410.13,
+89.77
+],
+"rot": 5.58,
+"scale": [
+0.46,
+0.42,
+0.56
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-157.98,
+411.27,
+90.46
+],
+"rot": 1.81,
+"scale": [
+0.41,
+0.44,
+0.56
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-156.62,
+412.1,
+90.48
+],
+"rot": 1.94,
+"scale": [
+0.36,
+0.3,
+0.35
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-155.01,
+412.35,
+90.45
+],
+"rot": 0.06,
+"scale": [
+0.63,
+0.56,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-117.16,
+459.17,
+67.23
+],
+"rot": 5.62,
+"scale": [
+0.64,
+0.66,
+0.77
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-113.97,
+460.36,
+67.16
+],
+"rot": 2.71,
+"scale": [
+0.56,
+0.55,
+0.69
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-113.81,
+459.72,
+66.49
+],
+"rot": 1.89,
+"scale": [
+0.35,
+0.27,
+0.23
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-113.33,
+460.58,
+67.15
+],
+"rot": 0.49,
+"scale": [
+0.57,
+0.54,
+0.44
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-112.75,
+460.6,
+67.11
+],
+"rot": 0.74,
+"scale": [
+0.68,
+0.83,
+1.08
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-111.94,
+461.3,
+67.14
+],
+"rot": 3.69,
+"scale": [
+0.72,
+0.63,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-111.34,
+461.42,
+67.22
+],
+"rot": 4.88,
+"scale": [
+0.53,
+0.49,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-111.03,
+460.94,
+66.48
+],
+"rot": 1.01,
+"scale": [
+0.44,
+0.4,
+0.34
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-110.49,
+461.79,
+67.17
+],
+"rot": 2.27,
+"scale": [
+0.51,
+0.4,
+0.37
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-108.86,
+462.12,
+67.13
+],
+"rot": 5.17,
+"scale": [
+0.66,
+0.54,
+0.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-108.94,
+461.61,
+66.48
+],
+"rot": 0.22,
+"scale": [
+0.37,
+0.39,
+0.38
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-108.36,
+462.44,
+67.12
+],
+"rot": 2.1,
+"scale": [
+0.58,
+0.66,
+0.63
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-108.08,
+462.11,
+66.47
+],
+"rot": 4.73,
+"scale": [
+0.53,
+0.49,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-107.6,
+462.61,
+67.14
+],
+"rot": 5.06,
+"scale": [
+0.76,
+0.6,
+0.66
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-107.45,
+462.2,
+66.47
+],
+"rot": 5.28,
+"scale": [
+0.35,
+0.42,
+0.52
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-107.07,
+462.95,
+67.14
+],
+"rot": 1.78,
+"scale": [
+0.7,
+0.61,
+0.7
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-105.89,
+463.08,
+67.12
+],
+"rot": 5.45,
+"scale": [
+0.91,
+0.69,
+0.63
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-105.58,
+463.67,
+67.15
+],
+"rot": 0.68,
+"scale": [
+0.76,
+0.59,
+0.69
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-105.06,
+463.92,
+67.16
+],
+"rot": 6.11,
+"scale": [
+0.61,
+0.48,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-104.15,
+464.18,
+67.22
+],
+"rot": 1.51,
+"scale": [
+0.53,
+0.64,
+0.79
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-103.02,
+464.19,
+67.15
+],
+"rot": 5.44,
+"scale": [
+0.56,
+0.52,
+0.44
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-102.54,
+464.38,
+67.13
+],
+"rot": 5.08,
+"scale": [
+0.85,
+0.68,
+0.88
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-101.84,
+465.0,
+67.23
+],
+"rot": 2.78,
+"scale": [
+0.54,
+0.65,
+0.64
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-101.13,
+465.46,
+67.14
+],
+"rot": 0.55,
+"scale": [
+0.68,
+0.65,
+0.62
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-100.2,
+465.5,
+67.13
+],
+"rot": 0.43,
+"scale": [
+0.86,
+0.65,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-99.69,
+465.63,
+67.23
+],
+"rot": 2.51,
+"scale": [
+0.63,
+0.53,
+0.49
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-98.28,
+466.65,
+67.13
+],
+"rot": 5.21,
+"scale": [
+0.84,
+0.7,
+0.93
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-97.54,
+466.6,
+67.16
+],
+"rot": 2.13,
+"scale": [
+0.43,
+0.46,
+0.56
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-96.9,
+467.19,
+67.23
+],
+"rot": 4.85,
+"scale": [
+0.68,
+0.69,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-95.79,
+466.93,
+67.13
+],
+"rot": 4.64,
+"scale": [
+0.73,
+0.6,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-94.79,
+467.92,
+67.16
+],
+"rot": 2.02,
+"scale": [
+0.6,
+0.47,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-94.05,
+468.21,
+67.22
+],
+"rot": 3.55,
+"scale": [
+0.63,
+0.63,
+0.58
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-93.19,
+468.81,
+67.17
+],
+"rot": 6.16,
+"scale": [
+0.44,
+0.34,
+0.32
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-92.11,
+468.36,
+67.06
+],
+"rot": 2.56,
+"scale": [
+1.34,
+1.15,
+1.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-90.94,
+468.77,
+67.08
+],
+"rot": 2.01,
+"scale": [
+1.07,
+1.02,
+0.87
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-92.06,
+471.26,
+67.15
+],
+"rot": 3.16,
+"scale": [
+0.56,
+0.46,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-92.32,
+472.54,
+67.22
+],
+"rot": 5.38,
+"scale": [
+0.82,
+0.86,
+0.92
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-93.4,
+474.25,
+67.14
+],
+"rot": 2.96,
+"scale": [
+0.52,
+0.56,
+0.49
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-93.65,
+475.46,
+67.12
+],
+"rot": 2.9,
+"scale": [
+0.66,
+0.76,
+0.86
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-94.18,
+476.9,
+67.16
+],
+"rot": 3.48,
+"scale": [
+0.49,
+0.49,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-94.97,
+478.19,
+67.15
+],
+"rot": 5.18,
+"scale": [
+0.46,
+0.46,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-94.74,
+479.36,
+67.15
+],
+"rot": 3.06,
+"scale": [
+0.54,
+0.56,
+0.73
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-95.17,
+479.98,
+67.13
+],
+"rot": 5.93,
+"scale": [
+0.73,
+0.65,
+0.64
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-95.12,
+480.22,
+66.47
+],
+"rot": 4.15,
+"scale": [
+0.44,
+0.48,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-95.74,
+481.43,
+67.23
+],
+"rot": 0.12,
+"scale": [
+0.74,
+0.69,
+0.8
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-95.7,
+481.44,
+66.47
+],
+"rot": 3.56,
+"scale": [
+0.44,
+0.43,
+0.37
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-95.83,
+482.43,
+67.16
+],
+"rot": 4.65,
+"scale": [
+0.31,
+0.37,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-96.85,
+483.97,
+67.15
+],
+"rot": 5.31,
+"scale": [
+0.76,
+0.6,
+0.75
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-96.85,
+483.93,
+66.48
+],
+"rot": 0.35,
+"scale": [
+0.53,
+0.39,
+0.34
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-97.08,
+485.28,
+67.12
+],
+"rot": 0.19,
+"scale": [
+0.62,
+0.69,
+0.76
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-97.23,
+486.08,
+67.1
+],
+"rot": 0.24,
+"scale": [
+1.07,
+0.87,
+0.96
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-97.35,
+485.84,
+66.48
+],
+"rot": 3.49,
+"scale": [
+0.53,
+0.4,
+0.48
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_f",
+"p": [
+-92.26,
+471.25,
+67.34
+],
+"rot": 3.9,
+"scale": [
+0.97,
+0.99,
+0.97
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_d",
+"p": [
+-115.56,
+461.74,
+86.25
+],
+"rot": 2.14,
+"scale": [
+0.8,
+0.71,
+0.65
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-114.45,
+462.98,
+86.14
+],
+"rot": 3.72,
+"scale": [
+0.71,
+0.79,
+0.72
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-114.26,
+462.02,
+85.49
+],
+"rot": 3.28,
+"scale": [
+0.54,
+0.43,
+0.55
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-112.99,
+463.29,
+86.16
+],
+"rot": 3.48,
+"scale": [
+0.75,
+0.61,
+0.49
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-112.86,
+462.72,
+85.49
+],
+"rot": 3.95,
+"scale": [
+0.56,
+0.45,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-111.19,
+463.47,
+86.18
+],
+"rot": 0.52,
+"scale": [
+0.4,
+0.41,
+0.51
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-110.83,
+463.82,
+86.24
+],
+"rot": 1.75,
+"scale": [
+0.58,
+0.56,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-110.15,
+464.15,
+86.18
+],
+"rot": 1.29,
+"scale": [
+0.45,
+0.46,
+0.4
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-109.55,
+464.32,
+86.16
+],
+"rot": 4.13,
+"scale": [
+0.68,
+0.54,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-108.18,
+464.7,
+86.08
+],
+"rot": 0.3,
+"scale": [
+0.94,
+1.14,
+1.2
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-107.29,
+465.89,
+86.09
+],
+"rot": 4.66,
+"scale": [
+1.51,
+1.13,
+1.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-105.14,
+466.18,
+86.09
+],
+"rot": 5.03,
+"scale": [
+1.04,
+1.01,
+1.21
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-105.07,
+465.63,
+85.5
+],
+"rot": 1.15,
+"scale": [
+0.29,
+0.36,
+0.42
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-104.46,
+466.58,
+86.12
+],
+"rot": 1.46,
+"scale": [
+0.76,
+0.78,
+0.86
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-104.4,
+466.04,
+85.5
+],
+"rot": 0.84,
+"scale": [
+0.38,
+0.32,
+0.27
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-103.66,
+466.95,
+86.17
+],
+"rot": 4.8,
+"scale": [
+0.66,
+0.49,
+0.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-101.4,
+467.5,
+86.14
+],
+"rot": 4.07,
+"scale": [
+0.93,
+0.78,
+0.83
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-100.69,
+467.69,
+86.24
+],
+"rot": 5.55,
+"scale": [
+1.03,
+0.8,
+0.76
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-100.57,
+467.44,
+85.49
+],
+"rot": 1.48,
+"scale": [
+0.45,
+0.49,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-93.82,
+471.12,
+86.13
+],
+"rot": 1.17,
+"scale": [
+0.67,
+0.81,
+1.05
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-94.26,
+472.23,
+86.12
+],
+"rot": 2.49,
+"scale": [
+0.67,
+0.69,
+0.63
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-94.72,
+472.63,
+86.17
+],
+"rot": 4.19,
+"scale": [
+0.74,
+0.56,
+0.68
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-95.29,
+473.04,
+86.08
+],
+"rot": 2.4,
+"scale": [
+1.14,
+1.0,
+0.98
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-95.4,
+474.13,
+86.11
+],
+"rot": 2.97,
+"scale": [
+0.81,
+0.92,
+1.12
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-95.58,
+475.36,
+86.24
+],
+"rot": 2.54,
+"scale": [
+0.82,
+0.68,
+0.73
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-95.58,
+475.42,
+85.49
+],
+"rot": 1.84,
+"scale": [
+0.37,
+0.44,
+0.56
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-96.15,
+476.59,
+86.09
+],
+"rot": 2.65,
+"scale": [
+1.29,
+1.11,
+1.25
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-96.42,
+476.93,
+86.14
+],
+"rot": 0.32,
+"scale": [
+0.67,
+0.7,
+0.58
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-96.47,
+478.25,
+86.18
+],
+"rot": 5.65,
+"scale": [
+0.61,
+0.5,
+0.49
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-97.27,
+478.77,
+86.13
+],
+"rot": 1.95,
+"scale": [
+0.75,
+0.81,
+0.77
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-97.33,
+478.61,
+85.5
+],
+"rot": 4.18,
+"scale": [
+0.36,
+0.34,
+0.32
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-98.06,
+480.94,
+86.2
+],
+"rot": 3.48,
+"scale": [
+0.32,
+0.31,
+0.27
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-98.02,
+481.37,
+86.2
+],
+"rot": 1.65,
+"scale": [
+0.39,
+0.35,
+0.3
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-98.55,
+483.24,
+86.15
+],
+"rot": 3.56,
+"scale": [
+0.8,
+0.69,
+0.65
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_e",
+"p": [
+-95.22,
+470.83,
+86.16
+],
+"rot": 2.3,
+"scale": [
+0.97,
+0.92,
+0.92
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_e",
+"p": [
+-97.03,
+471.21,
+86.15
+],
+"rot": 5.08,
+"scale": [
+0.58,
+0.66,
+0.61
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_a",
+"p": [
+-115.75,
+462.47,
+87.38
+],
+"rot": 5.71,
+"scale": [
+0.65,
+0.74,
+0.69
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-116.29,
+462.98,
+87.68
+],
+"rot": 2.22,
+"scale": [
+0.72,
+0.68,
+0.69
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-115.93,
+463.29,
+87.07
+],
+"rot": 4.66,
+"scale": [
+0.62,
+0.73,
+0.91
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-115.69,
+462.47,
+87.63
+],
+"rot": 5.62,
+"scale": [
+0.75,
+0.67,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-115.28,
+462.84,
+87.57
+],
+"rot": 3.34,
+"scale": [
+0.53,
+0.6,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+278.65,
+420.39,
+34.83
+],
+"rot": 1.85,
+"scale": [
+2.29,
+2.45,
+2.09
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.74,
+422.23,
+34.86
+],
+"rot": 5.53,
+"scale": [
+1.86,
+1.82,
+2.3
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+283.07,
+421.8,
+34.85
+],
+"rot": 2.8,
+"scale": [
+2.49,
+2.19,
+2.16
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+284.56,
+422.69,
+34.85
+],
+"rot": 4.89,
+"scale": [
+2.88,
+2.91,
+3.21
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+285.6,
+423.98,
+34.87
+],
+"rot": 0.08,
+"scale": [
+1.7,
+1.94,
+2.22
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+286.68,
+423.99,
+34.9
+],
+"rot": 3.82,
+"scale": [
+1.37,
+1.59,
+1.32
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+287.64,
+423.64,
+34.86
+],
+"rot": 3.51,
+"scale": [
+1.84,
+1.89,
+2.24
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+289.0,
+424.93,
+34.84
+],
+"rot": 1.1,
+"scale": [
+2.57,
+2.79,
+2.89
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.02,
+425.78,
+34.86
+],
+"rot": 0.45,
+"scale": [
+2.32,
+1.92,
+1.76
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.68,
+427.55,
+34.88
+],
+"rot": 4.51,
+"scale": [
+1.53,
+1.62,
+2.07
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+296.4,
+427.87,
+34.83
+],
+"rot": 3.39,
+"scale": [
+2.39,
+2.27,
+2.64
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+296.64,
+426.79,
+34.22
+],
+"rot": 3.4,
+"scale": [
+0.8,
+0.78,
+0.72
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.46,
+427.16,
+34.82
+],
+"rot": 0.62,
+"scale": [
+2.77,
+2.54,
+2.93
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+298.29,
+428.7,
+34.89
+],
+"rot": 0.71,
+"scale": [
+1.26,
+1.09,
+1.31
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+299.76,
+427.98,
+34.22
+],
+"rot": 2.17,
+"scale": [
+0.92,
+0.92,
+0.74
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+300.39,
+428.92,
+34.9
+],
+"rot": 2.78,
+"scale": [
+1.09,
+1.04,
+1.06
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+300.53,
+428.19,
+34.22
+],
+"rot": 3.47,
+"scale": [
+0.71,
+0.85,
+1.04
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+301.53,
+429.28,
+34.87
+],
+"rot": 2.83,
+"scale": [
+1.81,
+1.49,
+1.75
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+303.33,
+430.58,
+34.9
+],
+"rot": 3.46,
+"scale": [
+1.46,
+1.48,
+1.69
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+304.54,
+430.68,
+34.83
+],
+"rot": 2.99,
+"scale": [
+2.47,
+2.65,
+2.34
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+304.79,
+430.05,
+34.22
+],
+"rot": 1.23,
+"scale": [
+0.89,
+0.77,
+0.98
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+305.41,
+431.95,
+34.83
+],
+"rot": 0.95,
+"scale": [
+4.01,
+3.14,
+3.72
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+306.65,
+431.79,
+34.83
+],
+"rot": 2.25,
+"scale": [
+2.32,
+2.87,
+2.75
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+308.11,
+431.69,
+34.89
+],
+"rot": 2.58,
+"scale": [
+1.74,
+1.55,
+1.51
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+308.51,
+432.29,
+34.86
+],
+"rot": 5.76,
+"scale": [
+2.43,
+2.58,
+2.41
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+308.68,
+431.4,
+34.22
+],
+"rot": 0.36,
+"scale": [
+0.89,
+1.0,
+1.19
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+311.2,
+432.42,
+34.22
+],
+"rot": 5.12,
+"scale": [
+0.98,
+0.84,
+0.88
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+311.7,
+433.58,
+34.89
+],
+"rot": 6.14,
+"scale": [
+1.91,
+1.5,
+1.61
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_e",
+"p": [
+279.2,
+427.62,
+34.17
+],
+"rot": 4.57,
+"scale": [
+0.9,
+0.96,
+1.03
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_e",
+"p": [
+286.3,
+425.66,
+34.11
+],
+"rot": 5.74,
+"scale": [
+1.22,
+1.09,
+1.08
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_e",
+"p": [
+285.02,
+429.54,
+34.32
+],
+"rot": 1.57,
+"scale": [
+1.04,
+0.97,
+0.79
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_e",
+"p": [
+285.59,
+425.64,
+34.22
+],
+"rot": 2.89,
+"scale": [
+0.92,
+0.96,
+1.01
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_f",
+"p": [
+277.28,
+422.58,
+34.36
+],
+"rot": 4.96,
+"scale": [
+1.68,
+1.96,
+1.97
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_f",
+"p": [
+279.4,
+425.38,
+34.2
+],
+"rot": 0.94,
+"scale": [
+1.75,
+1.93,
+1.81
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_f",
+"p": [
+307.8,
+436.46,
+33.97
+],
+"rot": 3.7,
+"scale": [
+1.39,
+1.43,
+1.38
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_d",
+"p": [
+291.13,
+431.69,
+34.63
+],
+"rot": 3.0,
+"scale": [
+1.35,
+1.18,
+1.06
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+295.58,
+433.31,
+34.65
+],
+"rot": 5.26,
+"scale": [
+0.54,
+0.47,
+0.6
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.98,
+433.03,
+34.64
+],
+"rot": 5.52,
+"scale": [
+1.18,
+0.92,
+1.0
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+296.34,
+433.6,
+34.62
+],
+"rot": 2.14,
+"scale": [
+1.73,
+1.45,
+1.69
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+292.5,
+432.06,
+34.64
+],
+"rot": 1.32,
+"scale": [
+0.84,
+0.93,
+1.09
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+295.4,
+433.23,
+34.64
+],
+"rot": 2.27,
+"scale": [
+0.81,
+0.89,
+0.79
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.26,
+453.51,
+34.65
+],
+"rot": 2.81,
+"scale": [
+0.82,
+0.69,
+0.58
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.82,
+444.19,
+34.64
+],
+"rot": 5.0,
+"scale": [
+0.76,
+0.94,
+0.76
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.42,
+442.96,
+34.65
+],
+"rot": 2.57,
+"scale": [
+0.83,
+0.86,
+0.84
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.21,
+445.99,
+34.65
+],
+"rot": 4.39,
+"scale": [
+0.86,
+0.94,
+0.96
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+271.45,
+435.15,
+34.66
+],
+"rot": 6.19,
+"scale": [
+0.37,
+0.44,
+0.49
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.67,
+437.15,
+34.64
+],
+"rot": 5.68,
+"scale": [
+1.33,
+1.16,
+1.37
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+278.84,
+426.83,
+37.78
+],
+"rot": 0.66,
+"scale": [
+0.49,
+0.45,
+0.38
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.6,
+434.06,
+37.75
+],
+"rot": 1.5,
+"scale": [
+0.7,
+0.87,
+0.88
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+295.65,
+433.32,
+37.76
+],
+"rot": 5.75,
+"scale": [
+1.13,
+1.07,
+1.38
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.29,
+432.88,
+37.78
+],
+"rot": 4.79,
+"scale": [
+0.46,
+0.48,
+0.61
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.41,
+450.59,
+37.76
+],
+"rot": 0.91,
+"scale": [
+1.27,
+1.07,
+1.12
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.39,
+445.51,
+37.78
+],
+"rot": 1.97,
+"scale": [
+0.57,
+0.65,
+0.68
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.79,
+446.95,
+37.77
+],
+"rot": 2.38,
+"scale": [
+0.72,
+0.83,
+1.0
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.16,
+445.94,
+37.78
+],
+"rot": 5.19,
+"scale": [
+0.38,
+0.4,
+0.39
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.46,
+442.57,
+37.77
+],
+"rot": 0.29,
+"scale": [
+0.92,
+1.02,
+1.2
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.12,
+443.49,
+37.76
+],
+"rot": 1.93,
+"scale": [
+1.27,
+0.98,
+0.88
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+295.81,
+433.52,
+40.88
+],
+"rot": 4.72,
+"scale": [
+0.64,
+0.73,
+0.9
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.55,
+432.97,
+40.88
+],
+"rot": 0.37,
+"scale": [
+0.97,
+1.01,
+0.93
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.8,
+432.72,
+40.89
+],
+"rot": 1.88,
+"scale": [
+0.92,
+0.79,
+0.95
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+296.26,
+433.66,
+40.87
+],
+"rot": 6.18,
+"scale": [
+1.29,
+1.23,
+1.41
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.31,
+432.48,
+40.87
+],
+"rot": 2.84,
+"scale": [
+1.31,
+1.13,
+0.92
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.06,
+454.08,
+40.87
+],
+"rot": 4.47,
+"scale": [
+0.92,
+0.94,
+0.86
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.65,
+437.03,
+40.9
+],
+"rot": 4.56,
+"scale": [
+0.56,
+0.56,
+0.49
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.69,
+437.09,
+40.9
+],
+"rot": 4.69,
+"scale": [
+0.69,
+0.58,
+0.66
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.86,
+436.86,
+40.87
+],
+"rot": 1.89,
+"scale": [
+1.85,
+1.56,
+1.63
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.87,
+431.68,
+40.87
+],
+"rot": 2.45,
+"scale": [
+1.74,
+1.42,
+1.38
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.6,
+427.81,
+44.0
+],
+"rot": 2.7,
+"scale": [
+0.74,
+0.78,
+0.91
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+278.92,
+426.8,
+44.02
+],
+"rot": 5.92,
+"scale": [
+0.63,
+0.58,
+0.69
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+279.1,
+426.86,
+44.01
+],
+"rot": 4.92,
+"scale": [
+0.67,
+0.81,
+0.68
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+286.47,
+429.77,
+44.01
+],
+"rot": 4.47,
+"scale": [
+0.6,
+0.69,
+0.84
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.0,
+430.32,
+44.01
+],
+"rot": 3.4,
+"scale": [
+1.0,
+0.93,
+0.9
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.78,
+433.03,
+44.02
+],
+"rot": 0.85,
+"scale": [
+0.36,
+0.44,
+0.38
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.59,
+444.77,
+43.99
+],
+"rot": 3.42,
+"scale": [
+1.32,
+1.51,
+1.39
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.38,
+442.83,
+43.99
+],
+"rot": 1.81,
+"scale": [
+1.16,
+1.24,
+1.0
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+282.46,
+428.17,
+47.13
+],
+"rot": 0.09,
+"scale": [
+0.79,
+0.85,
+0.8
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+292.24,
+432.1,
+47.13
+],
+"rot": 4.37,
+"scale": [
+0.67,
+0.61,
+0.73
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.37,
+432.39,
+47.11
+],
+"rot": 6.25,
+"scale": [
+1.26,
+1.03,
+1.1
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.28,
+448.61,
+47.1
+],
+"rot": 5.96,
+"scale": [
+2.16,
+1.77,
+2.1
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.67,
+444.6,
+47.13
+],
+"rot": 4.44,
+"scale": [
+0.88,
+0.88,
+1.08
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.16,
+443.52,
+47.12
+],
+"rot": 4.65,
+"scale": [
+1.17,
+1.04,
+1.03
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.86,
+441.76,
+47.14
+],
+"rot": 2.34,
+"scale": [
+0.38,
+0.46,
+0.49
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.11,
+443.53,
+47.12
+],
+"rot": 5.41,
+"scale": [
+1.08,
+0.88,
+0.87
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.54,
+445.05,
+47.13
+],
+"rot": 6.0,
+"scale": [
+1.0,
+0.91,
+1.07
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.36,
+438.16,
+47.1
+],
+"rot": 0.94,
+"scale": [
+1.69,
+1.51,
+1.74
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+271.53,
+434.79,
+47.13
+],
+"rot": 2.14,
+"scale": [
+0.67,
+0.65,
+0.64
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+271.41,
+435.24,
+47.11
+],
+"rot": 5.38,
+"scale": [
+1.19,
+1.31,
+1.62
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.77,
+436.78,
+47.14
+],
+"rot": 2.85,
+"scale": [
+0.57,
+0.51,
+0.65
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.84,
+436.74,
+47.11
+],
+"rot": 3.92,
+"scale": [
+0.89,
+1.04,
+1.06
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+286.89,
+430.05,
+50.23
+],
+"rot": 4.52,
+"scale": [
+1.1,
+1.22,
+1.5
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+286.97,
+430.09,
+50.24
+],
+"rot": 3.77,
+"scale": [
+1.1,
+1.08,
+1.37
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+287.71,
+430.33,
+50.24
+],
+"rot": 3.54,
+"scale": [
+1.36,
+1.11,
+1.26
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+287.41,
+430.13,
+50.26
+],
+"rot": 2.04,
+"scale": [
+0.49,
+0.49,
+0.56
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+284.47,
+428.9,
+50.23
+],
+"rot": 0.71,
+"scale": [
+1.48,
+1.32,
+1.5
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+284.6,
+429.01,
+50.25
+],
+"rot": 3.91,
+"scale": [
+0.51,
+0.6,
+0.7
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.22,
+445.85,
+50.25
+],
+"rot": 3.26,
+"scale": [
+0.8,
+0.68,
+0.57
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.91,
+441.58,
+50.27
+],
+"rot": 2.96,
+"scale": [
+0.34,
+0.3,
+0.37
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.52,
+442.67,
+50.25
+],
+"rot": 4.02,
+"scale": [
+1.01,
+0.81,
+1.03
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.82,
+441.67,
+50.25
+],
+"rot": 6.19,
+"scale": [
+0.62,
+0.74,
+0.9
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.02,
+433.65,
+50.27
+],
+"rot": 1.71,
+"scale": [
+0.23,
+0.27,
+0.22
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.77,
+429.19,
+50.25
+],
+"rot": 4.54,
+"scale": [
+0.61,
+0.54,
+0.62
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.22,
+430.6,
+53.35
+],
+"rot": 4.11,
+"scale": [
+1.16,
+1.19,
+1.19
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+287.93,
+430.37,
+53.35
+],
+"rot": 4.0,
+"scale": [
+1.25,
+1.39,
+1.56
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.58,
+444.98,
+53.37
+],
+"rot": 5.67,
+"scale": [
+0.99,
+0.9,
+1.05
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.98,
+444.11,
+53.35
+],
+"rot": 2.61,
+"scale": [
+1.19,
+1.21,
+1.04
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.6,
+444.77,
+53.37
+],
+"rot": 0.69,
+"scale": [
+0.77,
+0.78,
+0.85
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.19,
+430.52,
+56.5
+],
+"rot": 3.02,
+"scale": [
+0.38,
+0.47,
+0.52
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.68,
+430.63,
+56.49
+],
+"rot": 2.52,
+"scale": [
+0.49,
+0.51,
+0.57
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+287.29,
+430.03,
+56.48
+],
+"rot": 6.27,
+"scale": [
+1.36,
+1.16,
+1.08
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+298.36,
+434.38,
+56.48
+],
+"rot": 5.25,
+"scale": [
+0.83,
+0.8,
+0.73
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.66,
+442.17,
+56.48
+],
+"rot": 2.78,
+"scale": [
+0.8,
+0.88,
+1.13
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.26,
+445.88,
+56.47
+],
+"rot": 2.23,
+"scale": [
+1.69,
+1.36,
+1.24
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.1,
+433.35,
+56.5
+],
+"rot": 4.58,
+"scale": [
+0.42,
+0.35,
+0.41
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.09,
+433.58,
+56.46
+],
+"rot": 5.6,
+"scale": [
+1.34,
+1.13,
+1.01
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+279.81,
+427.15,
+59.62
+],
+"rot": 1.89,
+"scale": [
+0.42,
+0.52,
+0.53
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+283.1,
+428.55,
+59.61
+],
+"rot": 5.53,
+"scale": [
+0.97,
+0.84,
+0.98
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+285.23,
+429.37,
+59.62
+],
+"rot": 2.79,
+"scale": [
+0.44,
+0.48,
+0.59
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+290.97,
+431.52,
+59.62
+],
+"rot": 1.67,
+"scale": [
+0.46,
+0.44,
+0.45
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.24,
+433.92,
+59.6
+],
+"rot": 0.69,
+"scale": [
+1.11,
+0.97,
+0.79
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.83,
+434.21,
+59.62
+],
+"rot": 1.63,
+"scale": [
+0.43,
+0.45,
+0.51
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.48,
+433.0,
+59.61
+],
+"rot": 2.0,
+"scale": [
+0.77,
+0.76,
+0.86
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.79,
+432.99,
+59.6
+],
+"rot": 5.4,
+"scale": [
+1.22,
+1.2,
+1.36
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.86,
+433.12,
+59.59
+],
+"rot": 0.23,
+"scale": [
+0.8,
+0.99,
+0.88
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.68,
+449.61,
+59.6
+],
+"rot": 1.59,
+"scale": [
+1.0,
+1.02,
+0.86
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.15,
+451.24,
+59.62
+],
+"rot": 4.72,
+"scale": [
+0.75,
+0.62,
+0.63
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.71,
+449.64,
+59.62
+],
+"rot": 0.62,
+"scale": [
+0.32,
+0.35,
+0.35
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.87,
+449.38,
+59.62
+],
+"rot": 5.03,
+"scale": [
+0.59,
+0.54,
+0.46
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.96,
+451.81,
+59.58
+],
+"rot": 0.28,
+"scale": [
+1.85,
+1.47,
+1.21
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.52,
+432.37,
+59.61
+],
+"rot": 2.06,
+"scale": [
+0.83,
+0.68,
+0.69
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.46,
+432.4,
+59.6
+],
+"rot": 3.16,
+"scale": [
+0.62,
+0.77,
+0.84
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.29,
+433.05,
+59.61
+],
+"rot": 1.23,
+"scale": [
+0.52,
+0.54,
+0.65
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+278.36,
+426.58,
+62.74
+],
+"rot": 2.31,
+"scale": [
+0.46,
+0.41,
+0.36
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.9,
+454.32,
+62.74
+],
+"rot": 4.77,
+"scale": [
+0.46,
+0.49,
+0.45
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.93,
+451.83,
+62.73
+],
+"rot": 1.54,
+"scale": [
+0.85,
+0.69,
+0.61
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+271.14,
+435.99,
+62.72
+],
+"rot": 2.82,
+"scale": [
+1.01,
+0.98,
+0.92
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.69,
+437.17,
+62.72
+],
+"rot": 2.44,
+"scale": [
+0.8,
+0.8,
+0.73
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.48,
+437.49,
+62.74
+],
+"rot": 5.43,
+"scale": [
+0.49,
+0.42,
+0.35
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.38,
+432.54,
+62.72
+],
+"rot": 2.26,
+"scale": [
+0.99,
+1.01,
+0.85
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.33,
+432.96,
+62.73
+],
+"rot": 0.23,
+"scale": [
+0.86,
+0.74,
+0.7
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+277.65,
+426.36,
+65.86
+],
+"rot": 5.08,
+"scale": [
+0.56,
+0.56,
+0.56
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.79,
+427.89,
+65.85
+],
+"rot": 0.7,
+"scale": [
+0.55,
+0.61,
+0.72
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+277.05,
+426.0,
+65.83
+],
+"rot": 4.97,
+"scale": [
+1.04,
+0.83,
+1.0
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.51,
+434.07,
+65.86
+],
+"rot": 6.14,
+"scale": [
+0.78,
+0.72,
+0.73
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.1,
+432.44,
+65.86
+],
+"rot": 3.85,
+"scale": [
+0.59,
+0.57,
+0.66
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.13,
+433.95,
+65.86
+],
+"rot": 3.5,
+"scale": [
+0.55,
+0.61,
+0.54
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+296.18,
+433.5,
+65.83
+],
+"rot": 5.53,
+"scale": [
+1.16,
+0.97,
+1.04
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.67,
+432.9,
+65.83
+],
+"rot": 4.33,
+"scale": [
+1.5,
+1.37,
+1.19
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.05,
+443.78,
+65.86
+],
+"rot": 4.24,
+"scale": [
+0.35,
+0.3,
+0.32
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.88,
+441.85,
+65.83
+],
+"rot": 0.94,
+"scale": [
+1.43,
+1.43,
+1.47
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+279.97,
+427.18,
+68.96
+],
+"rot": 2.13,
+"scale": [
+1.2,
+1.31,
+1.5
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+277.97,
+426.34,
+68.95
+],
+"rot": 0.56,
+"scale": [
+1.7,
+1.53,
+1.55
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+280.54,
+427.34,
+68.94
+],
+"rot": 2.29,
+"scale": [
+1.11,
+1.29,
+1.47
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+287.81,
+430.26,
+68.96
+],
+"rot": 4.51,
+"scale": [
+1.19,
+0.99,
+1.19
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.79,
+430.78,
+68.96
+],
+"rot": 5.14,
+"scale": [
+0.92,
+1.02,
+1.13
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.59,
+430.51,
+68.94
+],
+"rot": 4.82,
+"scale": [
+1.25,
+1.32,
+1.08
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+292.85,
+432.25,
+68.94
+],
+"rot": 3.62,
+"scale": [
+1.39,
+1.24,
+1.23
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.77,
+434.26,
+68.98
+],
+"rot": 4.9,
+"scale": [
+0.5,
+0.39,
+0.41
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+296.64,
+433.72,
+68.97
+],
+"rot": 2.28,
+"scale": [
+0.54,
+0.56,
+0.54
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.06,
+434.01,
+68.96
+],
+"rot": 0.3,
+"scale": [
+0.81,
+0.99,
+0.82
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.85,
+432.6,
+68.95
+],
+"rot": 2.71,
+"scale": [
+1.15,
+1.08,
+1.02
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.9,
+428.67,
+68.97
+],
+"rot": 5.18,
+"scale": [
+0.86,
+0.7,
+0.79
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+284.91,
+429.09,
+72.07
+],
+"rot": 3.1,
+"scale": [
+1.17,
+1.15,
+1.24
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+290.39,
+431.21,
+72.06
+],
+"rot": 5.68,
+"scale": [
+2.05,
+1.6,
+1.69
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.92,
+434.18,
+72.08
+],
+"rot": 5.67,
+"scale": [
+0.71,
+0.87,
+0.93
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.25,
+432.54,
+72.08
+],
+"rot": 3.75,
+"scale": [
+1.13,
+1.02,
+1.26
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.72,
+447.2,
+72.1
+],
+"rot": 4.69,
+"scale": [
+0.53,
+0.42,
+0.47
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.03,
+446.62,
+72.07
+],
+"rot": 3.61,
+"scale": [
+1.22,
+1.25,
+1.57
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.54,
+442.72,
+72.07
+],
+"rot": 0.88,
+"scale": [
+0.88,
+0.93,
+0.85
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.77,
+447.03,
+72.1
+],
+"rot": 5.75,
+"scale": [
+0.52,
+0.44,
+0.44
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.39,
+445.45,
+72.1
+],
+"rot": 3.8,
+"scale": [
+0.51,
+0.51,
+0.52
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.24,
+430.6,
+72.09
+],
+"rot": 1.73,
+"scale": [
+0.92,
+0.74,
+0.88
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.11,
+433.57,
+72.07
+],
+"rot": 5.03,
+"scale": [
+1.67,
+1.3,
+1.45
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.88,
+446.86,
+75.21
+],
+"rot": 0.71,
+"scale": [
+0.89,
+0.74,
+0.93
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.19,
+443.43,
+75.19
+],
+"rot": 0.86,
+"scale": [
+1.16,
+1.24,
+1.58
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.56,
+442.49,
+75.22
+],
+"rot": 3.78,
+"scale": [
+0.27,
+0.32,
+0.3
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.64,
+447.56,
+75.19
+],
+"rot": 2.11,
+"scale": [
+0.98,
+0.99,
+0.87
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.32,
+445.56,
+75.22
+],
+"rot": 0.53,
+"scale": [
+0.55,
+0.48,
+0.45
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.92,
+428.76,
+75.19
+],
+"rot": 1.0,
+"scale": [
+1.54,
+1.36,
+1.56
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.71,
+429.31,
+75.22
+],
+"rot": 2.84,
+"scale": [
+0.45,
+0.35,
+0.45
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.94,
+428.8,
+75.22
+],
+"rot": 4.47,
+"scale": [
+0.74,
+0.72,
+0.82
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.15,
+430.48,
+78.32
+],
+"rot": 4.68,
+"scale": [
+1.07,
+1.11,
+1.43
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+290.96,
+431.5,
+78.33
+],
+"rot": 2.42,
+"scale": [
+0.59,
+0.55,
+0.6
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.1,
+430.51,
+78.32
+],
+"rot": 1.24,
+"scale": [
+1.4,
+1.27,
+1.07
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.3,
+430.43,
+78.32
+],
+"rot": 1.55,
+"scale": [
+0.72,
+0.8,
+1.01
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.79,
+452.21,
+78.32
+],
+"rot": 4.12,
+"scale": [
+0.96,
+1.09,
+1.14
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.08,
+443.7,
+78.34
+],
+"rot": 5.57,
+"scale": [
+0.43,
+0.36,
+0.29
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.31,
+443.19,
+78.33
+],
+"rot": 1.71,
+"scale": [
+0.67,
+0.64,
+0.52
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.15,
+446.15,
+78.31
+],
+"rot": 0.25,
+"scale": [
+1.12,
+1.12,
+1.42
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.76,
+436.98,
+78.31
+],
+"rot": 3.02,
+"scale": [
+1.13,
+1.09,
+0.92
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+269.32,
+440.62,
+78.32
+],
+"rot": 3.29,
+"scale": [
+1.09,
+0.95,
+1.19
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.68,
+427.89,
+81.46
+],
+"rot": 1.08,
+"scale": [
+0.5,
+0.61,
+0.61
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+277.39,
+426.26,
+81.44
+],
+"rot": 0.67,
+"scale": [
+1.08,
+0.96,
+1.08
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+279.56,
+427.11,
+81.47
+],
+"rot": 0.77,
+"scale": [
+0.37,
+0.36,
+0.32
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+296.03,
+433.45,
+81.42
+],
+"rot": 2.38,
+"scale": [
+1.54,
+1.31,
+1.37
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.74,
+447.34,
+81.43
+],
+"rot": 0.81,
+"scale": [
+1.83,
+1.65,
+1.68
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.28,
+445.8,
+81.44
+],
+"rot": 4.98,
+"scale": [
+1.4,
+1.09,
+0.88
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+269.51,
+440.28,
+81.43
+],
+"rot": 0.8,
+"scale": [
+1.62,
+1.26,
+1.63
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+269.43,
+440.45,
+81.43
+],
+"rot": 5.62,
+"scale": [
+1.11,
+1.12,
+1.15
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+271.65,
+434.68,
+81.44
+],
+"rot": 2.6,
+"scale": [
+0.91,
+0.89,
+0.91
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.86,
+436.68,
+81.45
+],
+"rot": 1.89,
+"scale": [
+0.57,
+0.71,
+0.67
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+269.81,
+439.39,
+81.45
+],
+"rot": 2.02,
+"scale": [
+0.46,
+0.51,
+0.59
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+279.66,
+427.01,
+84.55
+],
+"rot": 4.12,
+"scale": [
+1.52,
+1.41,
+1.18
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+277.43,
+426.2,
+84.56
+],
+"rot": 1.48,
+"scale": [
+0.9,
+0.98,
+0.82
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.61,
+427.91,
+84.54
+],
+"rot": 1.07,
+"scale": [
+1.05,
+1.28,
+1.16
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+283.25,
+428.42,
+84.55
+],
+"rot": 6.28,
+"scale": [
+0.87,
+1.01,
+1.24
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.13,
+451.0,
+84.55
+],
+"rot": 1.51,
+"scale": [
+1.21,
+1.23,
+1.31
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.54,
+450.31,
+84.56
+],
+"rot": 1.18,
+"scale": [
+0.74,
+0.81,
+0.79
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.03,
+451.39,
+84.56
+],
+"rot": 1.06,
+"scale": [
+0.98,
+0.82,
+0.89
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.17,
+453.71,
+84.57
+],
+"rot": 5.36,
+"scale": [
+0.69,
+0.79,
+0.72
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.69,
+449.9,
+84.57
+],
+"rot": 5.39,
+"scale": [
+0.96,
+0.75,
+0.96
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.83,
+436.84,
+84.54
+],
+"rot": 1.25,
+"scale": [
+1.42,
+1.3,
+1.64
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+271.17,
+435.74,
+84.58
+],
+"rot": 3.1,
+"scale": [
+0.44,
+0.45,
+0.39
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.57,
+437.19,
+84.56
+],
+"rot": 0.55,
+"scale": [
+1.37,
+1.09,
+1.0
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.03,
+431.09,
+84.54
+],
+"rot": 2.3,
+"scale": [
+1.32,
+1.57,
+2.03
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.81,
+431.63,
+84.56
+],
+"rot": 1.87,
+"scale": [
+0.9,
+1.12,
+1.01
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.1,
+427.65,
+87.7
+],
+"rot": 0.57,
+"scale": [
+0.68,
+0.6,
+0.55
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+279.45,
+426.95,
+87.68
+],
+"rot": 4.76,
+"scale": [
+1.23,
+1.07,
+0.89
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+280.42,
+427.41,
+87.7
+],
+"rot": 1.4,
+"scale": [
+0.55,
+0.44,
+0.41
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+289.5,
+431.01,
+87.68
+],
+"rot": 3.81,
+"scale": [
+1.48,
+1.23,
+1.52
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+289.77,
+431.1,
+87.69
+],
+"rot": 0.46,
+"scale": [
+0.79,
+0.7,
+0.75
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+289.94,
+431.08,
+87.67
+],
+"rot": 4.26,
+"scale": [
+0.84,
+0.86,
+1.02
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+286.27,
+429.77,
+87.68
+],
+"rot": 1.75,
+"scale": [
+1.26,
+0.98,
+1.19
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.88,
+451.88,
+87.69
+],
+"rot": 3.32,
+"scale": [
+0.8,
+0.87,
+1.04
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.26,
+453.48,
+87.7
+],
+"rot": 3.13,
+"scale": [
+0.71,
+0.62,
+0.55
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.29,
+450.64,
+87.66
+],
+"rot": 3.16,
+"scale": [
+1.28,
+1.31,
+1.38
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.95,
+449.42,
+87.66
+],
+"rot": 3.31,
+"scale": [
+1.23,
+1.19,
+1.09
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+296.1,
+433.49,
+90.79
+],
+"rot": 1.61,
+"scale": [
+1.24,
+1.05,
+1.12
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+296.97,
+433.96,
+90.81
+],
+"rot": 3.45,
+"scale": [
+0.74,
+0.69,
+0.74
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.13,
+448.88,
+90.78
+],
+"rot": 4.85,
+"scale": [
+1.8,
+1.71,
+1.53
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.24,
+453.46,
+90.82
+],
+"rot": 1.89,
+"scale": [
+0.54,
+0.54,
+0.63
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.18,
+453.75,
+90.81
+],
+"rot": 1.51,
+"scale": [
+0.64,
+0.61,
+0.73
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.13,
+451.21,
+90.79
+],
+"rot": 4.27,
+"scale": [
+1.22,
+1.18,
+1.07
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.34,
+453.33,
+90.8
+],
+"rot": 4.36,
+"scale": [
+0.86,
+0.79,
+0.74
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.13,
+451.11,
+90.81
+],
+"rot": 1.42,
+"scale": [
+0.87,
+0.76,
+0.94
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.47,
+437.56,
+90.82
+],
+"rot": 3.4,
+"scale": [
+0.35,
+0.36,
+0.39
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.4,
+437.82,
+90.81
+],
+"rot": 4.04,
+"scale": [
+0.68,
+0.58,
+0.5
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+269.57,
+439.78,
+90.82
+],
+"rot": 1.12,
+"scale": [
+0.71,
+0.55,
+0.47
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+290.39,
+431.24,
+93.92
+],
+"rot": 0.13,
+"scale": [
+1.26,
+1.17,
+1.02
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+295.61,
+433.4,
+93.93
+],
+"rot": 5.32,
+"scale": [
+0.73,
+0.68,
+0.79
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+295.76,
+433.51,
+93.9
+],
+"rot": 2.78,
+"scale": [
+1.38,
+1.12,
+0.97
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.1,
+432.86,
+93.92
+],
+"rot": 4.3,
+"scale": [
+0.97,
+0.89,
+1.1
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.86,
+436.58,
+93.94
+],
+"rot": 6.08,
+"scale": [
+0.44,
+0.51,
+0.52
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.97,
+436.43,
+93.93
+],
+"rot": 3.98,
+"scale": [
+0.74,
+0.64,
+0.54
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.92,
+451.68,
+97.05
+],
+"rot": 5.91,
+"scale": [
+0.61,
+0.69,
+0.87
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.26,
+446.05,
+97.03
+],
+"rot": 0.43,
+"scale": [
+1.42,
+1.45,
+1.55
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.42,
+443.01,
+97.04
+],
+"rot": 5.63,
+"scale": [
+0.67,
+0.76,
+0.79
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.76,
+447.12,
+97.06
+],
+"rot": 5.28,
+"scale": [
+0.43,
+0.4,
+0.43
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+268.39,
+443.0,
+97.05
+],
+"rot": 3.79,
+"scale": [
+0.47,
+0.52,
+0.43
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+278.13,
+426.49,
+100.18
+],
+"rot": 3.11,
+"scale": [
+0.73,
+0.62,
+0.72
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+277.59,
+426.34,
+100.17
+],
+"rot": 5.83,
+"scale": [
+0.47,
+0.55,
+0.71
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+280.78,
+427.62,
+100.15
+],
+"rot": 4.76,
+"scale": [
+1.35,
+1.18,
+1.23
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.94,
+428.07,
+100.17
+],
+"rot": 0.73,
+"scale": [
+0.96,
+0.92,
+1.12
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.12,
+432.37,
+100.15
+],
+"rot": 5.31,
+"scale": [
+1.72,
+1.42,
+1.29
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+292.99,
+432.29,
+100.17
+],
+"rot": 2.9,
+"scale": [
+0.6,
+0.56,
+0.72
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.01,
+438.7,
+100.15
+],
+"rot": 2.93,
+"scale": [
+1.65,
+1.34,
+1.65
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+271.4,
+435.35,
+100.16
+],
+"rot": 3.59,
+"scale": [
+1.48,
+1.16,
+1.42
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+274.29,
+427.75,
+100.17
+],
+"rot": 0.79,
+"scale": [
+1.03,
+0.81,
+0.84
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+274.17,
+428.12,
+100.19
+],
+"rot": 4.85,
+"scale": [
+0.38,
+0.35,
+0.31
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.3,
+430.49,
+100.15
+],
+"rot": 6.1,
+"scale": [
+1.59,
+1.31,
+1.08
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+278.49,
+426.67,
+103.28
+],
+"rot": 0.03,
+"scale": [
+1.06,
+1.17,
+1.04
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.95,
+432.63,
+103.28
+],
+"rot": 1.18,
+"scale": [
+1.33,
+1.18,
+1.22
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.47,
+432.54,
+103.28
+],
+"rot": 2.44,
+"scale": [
+1.33,
+1.04,
+1.15
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.4,
+434.13,
+103.26
+],
+"rot": 3.96,
+"scale": [
+1.06,
+1.3,
+1.41
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.81,
+433.0,
+103.26
+],
+"rot": 4.07,
+"scale": [
+1.46,
+1.64,
+1.59
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.68,
+434.08,
+103.27
+],
+"rot": 0.41,
+"scale": [
+0.91,
+1.05,
+0.92
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+283.45,
+428.65,
+106.42
+],
+"rot": 4.04,
+"scale": [
+0.31,
+0.31,
+0.27
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+282.02,
+428.01,
+106.42
+],
+"rot": 3.06,
+"scale": [
+0.64,
+0.56,
+0.68
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+283.54,
+428.74,
+106.4
+],
+"rot": 0.78,
+"scale": [
+0.93,
+0.74,
+0.77
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+282.1,
+428.14,
+106.41
+],
+"rot": 3.23,
+"scale": [
+0.68,
+0.76,
+0.86
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+277.65,
+426.36,
+106.41
+],
+"rot": 1.92,
+"scale": [
+0.77,
+0.61,
+0.59
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+295.63,
+433.33,
+106.39
+],
+"rot": 2.1,
+"scale": [
+1.38,
+1.07,
+1.26
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.09,
+432.79,
+106.4
+],
+"rot": 1.85,
+"scale": [
+0.92,
+0.83,
+0.68
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.38,
+453.22,
+106.41
+],
+"rot": 1.95,
+"scale": [
+0.69,
+0.64,
+0.61
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+274.32,
+427.93,
+106.39
+],
+"rot": 4.72,
+"scale": [
+1.1,
+1.02,
+1.32
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.29,
+432.99,
+106.42
+],
+"rot": 3.05,
+"scale": [
+0.64,
+0.5,
+0.47
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+276.84,
+428.37,
+109.2
+],
+"rot": 4.72,
+"scale": [
+1.01,
+1.03,
+1.12
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+277.96,
+429.38,
+109.86
+],
+"rot": 0.77,
+"scale": [
+1.87,
+1.92,
+1.84
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+278.0,
+428.88,
+109.2
+],
+"rot": 4.52,
+"scale": [
+0.83,
+0.8,
+0.76
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+280.1,
+430.0,
+109.88
+],
+"rot": 3.8,
+"scale": [
+0.9,
+1.01,
+1.24
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+280.16,
+429.61,
+109.2
+],
+"rot": 4.95,
+"scale": [
+1.15,
+1.01,
+1.01
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+280.92,
+430.65,
+109.89
+],
+"rot": 1.91,
+"scale": [
+1.58,
+1.32,
+1.48
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.15,
+430.04,
+109.2
+],
+"rot": 4.41,
+"scale": [
+1.12,
+0.98,
+0.96
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.99,
+431.06,
+109.85
+],
+"rot": 3.71,
+"scale": [
+1.52,
+1.77,
+1.52
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+282.15,
+430.45,
+109.2
+],
+"rot": 1.55,
+"scale": [
+0.99,
+0.88,
+1.08
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+284.23,
+431.26,
+109.86
+],
+"rot": 2.5,
+"scale": [
+1.43,
+1.42,
+1.46
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+285.4,
+432.09,
+109.86
+],
+"rot": 5.17,
+"scale": [
+1.67,
+1.97,
+2.42
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+285.35,
+431.65,
+109.2
+],
+"rot": 5.28,
+"scale": [
+0.81,
+0.67,
+0.68
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+287.22,
+432.95,
+109.86
+],
+"rot": 4.57,
+"scale": [
+2.22,
+1.73,
+1.77
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+287.32,
+432.47,
+109.2
+],
+"rot": 4.54,
+"scale": [
+0.97,
+0.82,
+0.93
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.61,
+433.27,
+109.9
+],
+"rot": 1.92,
+"scale": [
+0.89,
+0.97,
+0.79
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.6,
+432.92,
+109.2
+],
+"rot": 0.48,
+"scale": [
+0.95,
+1.01,
+1.01
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+290.5,
+433.94,
+109.86
+],
+"rot": 0.1,
+"scale": [
+2.43,
+1.96,
+2.29
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+290.73,
+433.9,
+109.2
+],
+"rot": 2.47,
+"scale": [
+0.77,
+0.74,
+0.88
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.18,
+434.91,
+109.88
+],
+"rot": 0.44,
+"scale": [
+0.81,
+0.99,
+1.26
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.23,
+434.82,
+109.2
+],
+"rot": 2.82,
+"scale": [
+0.81,
+1.01,
+0.9
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.74,
+435.12,
+109.2
+],
+"rot": 4.84,
+"scale": [
+0.76,
+0.87,
+0.99
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+294.78,
+435.75,
+109.91
+],
+"rot": 4.58,
+"scale": [
+0.61,
+0.76,
+0.89
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+295.84,
+436.32,
+109.87
+],
+"rot": 4.17,
+"scale": [
+1.48,
+1.7,
+1.76
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+295.86,
+435.76,
+109.2
+],
+"rot": 1.21,
+"scale": [
+0.65,
+0.75,
+0.88
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+297.29,
+436.76,
+109.9
+],
+"rot": 5.45,
+"scale": [
+0.84,
+1.04,
+1.29
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+261.1,
+483.45,
+34.66
+],
+"rot": 1.32,
+"scale": [
+0.35,
+0.43,
+0.45
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+260.12,
+486.05,
+34.62
+],
+"rot": 0.27,
+"scale": [
+1.41,
+1.34,
+1.16
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+261.25,
+483.09,
+34.65
+],
+"rot": 4.98,
+"scale": [
+0.98,
+0.79,
+0.76
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+261.51,
+482.45,
+34.64
+],
+"rot": 4.09,
+"scale": [
+0.92,
+0.75,
+0.69
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+260.31,
+485.45,
+34.66
+],
+"rot": 1.77,
+"scale": [
+0.4,
+0.35,
+0.32
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+260.62,
+484.67,
+34.66
+],
+"rot": 1.16,
+"scale": [
+0.33,
+0.39,
+0.34
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.08,
+478.56,
+34.64
+],
+"rot": 3.88,
+"scale": [
+0.96,
+0.91,
+0.85
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+262.83,
+479.15,
+34.64
+],
+"rot": 4.07,
+"scale": [
+0.89,
+0.83,
+1.01
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.21,
+473.0,
+34.66
+],
+"rot": 0.42,
+"scale": [
+0.63,
+0.54,
+0.65
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.0,
+493.91,
+37.78
+],
+"rot": 2.93,
+"scale": [
+0.47,
+0.46,
+0.48
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+260.3,
+485.61,
+37.77
+],
+"rot": 6.22,
+"scale": [
+0.83,
+0.82,
+0.83
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+260.42,
+485.17,
+37.77
+],
+"rot": 4.38,
+"scale": [
+0.62,
+0.52,
+0.62
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+259.32,
+488.09,
+37.77
+],
+"rot": 0.44,
+"scale": [
+0.85,
+0.88,
+1.11
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+260.84,
+484.26,
+37.74
+],
+"rot": 5.67,
+"scale": [
+1.32,
+1.19,
+1.03
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+258.93,
+489.2,
+37.75
+],
+"rot": 3.17,
+"scale": [
+1.31,
+1.08,
+1.25
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+260.64,
+484.51,
+37.77
+],
+"rot": 2.21,
+"scale": [
+0.99,
+0.84,
+0.77
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.25,
+475.7,
+37.74
+],
+"rot": 3.38,
+"scale": [
+0.96,
+1.18,
+0.96
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.1,
+470.82,
+37.75
+],
+"rot": 0.44,
+"scale": [
+1.05,
+0.97,
+1.02
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.24,
+470.24,
+37.74
+],
+"rot": 4.59,
+"scale": [
+1.59,
+1.55,
+2.0
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.3,
+467.68,
+37.75
+],
+"rot": 3.44,
+"scale": [
+1.91,
+1.63,
+1.61
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.37,
+467.69,
+37.75
+],
+"rot": 1.85,
+"scale": [
+1.16,
+1.03,
+1.2
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.9,
+466.33,
+37.75
+],
+"rot": 4.89,
+"scale": [
+1.54,
+1.45,
+1.63
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.28,
+470.47,
+40.87
+],
+"rot": 5.57,
+"scale": [
+1.05,
+1.14,
+1.02
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.28,
+467.75,
+40.89
+],
+"rot": 4.52,
+"scale": [
+0.72,
+0.8,
+0.71
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.6,
+492.65,
+43.99
+],
+"rot": 4.61,
+"scale": [
+1.63,
+1.49,
+1.43
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.37,
+493.02,
+44.02
+],
+"rot": 4.5,
+"scale": [
+0.69,
+0.67,
+0.86
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+259.7,
+487.17,
+44.0
+],
+"rot": 5.86,
+"scale": [
+0.67,
+0.73,
+0.77
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+256.76,
+494.49,
+47.1
+],
+"rot": 5.03,
+"scale": [
+1.66,
+1.46,
+1.83
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+260.89,
+484.03,
+50.25
+],
+"rot": 4.16,
+"scale": [
+0.57,
+0.52,
+0.48
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+261.27,
+483.13,
+50.23
+],
+"rot": 3.88,
+"scale": [
+0.96,
+1.0,
+0.94
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.19,
+475.67,
+50.24
+],
+"rot": 0.19,
+"scale": [
+1.04,
+0.92,
+1.0
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.39,
+492.87,
+56.49
+],
+"rot": 1.56,
+"scale": [
+0.72,
+0.77,
+0.63
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.1,
+493.71,
+59.62
+],
+"rot": 0.69,
+"scale": [
+0.36,
+0.43,
+0.46
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.75,
+491.97,
+59.62
+],
+"rot": 1.75,
+"scale": [
+0.43,
+0.45,
+0.52
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+259.69,
+487.09,
+59.62
+],
+"rot": 0.54,
+"scale": [
+0.58,
+0.49,
+0.41
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+262.31,
+480.33,
+59.61
+],
+"rot": 1.91,
+"scale": [
+0.84,
+0.94,
+0.77
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.1,
+478.19,
+59.6
+],
+"rot": 1.81,
+"scale": [
+1.12,
+0.96,
+1.02
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.16,
+475.69,
+59.61
+],
+"rot": 4.14,
+"scale": [
+0.59,
+0.71,
+0.85
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+262.03,
+480.88,
+59.61
+],
+"rot": 3.34,
+"scale": [
+0.84,
+0.81,
+0.7
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.21,
+478.0,
+59.62
+],
+"rot": 0.11,
+"scale": [
+0.56,
+0.46,
+0.5
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.41,
+469.99,
+62.73
+],
+"rot": 1.17,
+"scale": [
+0.96,
+0.91,
+0.8
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.52,
+472.0,
+62.72
+],
+"rot": 3.43,
+"scale": [
+1.18,
+0.94,
+0.82
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.03,
+470.94,
+62.73
+],
+"rot": 4.78,
+"scale": [
+0.76,
+0.88,
+0.96
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+258.39,
+490.24,
+65.85
+],
+"rot": 0.77,
+"scale": [
+0.8,
+0.7,
+0.62
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+261.56,
+482.48,
+65.82
+],
+"rot": 3.14,
+"scale": [
+1.48,
+1.36,
+1.17
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+259.63,
+487.36,
+65.84
+],
+"rot": 5.44,
+"scale": [
+0.97,
+1.07,
+1.23
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.78,
+474.02,
+65.86
+],
+"rot": 2.13,
+"scale": [
+0.75,
+0.59,
+0.58
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+262.23,
+480.43,
+65.84
+],
+"rot": 0.0,
+"scale": [
+0.92,
+0.76,
+0.83
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.52,
+477.37,
+65.83
+],
+"rot": 0.46,
+"scale": [
+1.29,
+1.52,
+1.39
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.36,
+475.11,
+65.86
+],
+"rot": 1.09,
+"scale": [
+0.48,
+0.46,
+0.46
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+262.42,
+480.28,
+65.83
+],
+"rot": 1.69,
+"scale": [
+1.96,
+1.63,
+1.61
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+258.02,
+491.51,
+68.96
+],
+"rot": 0.55,
+"scale": [
+0.98,
+0.98,
+0.93
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.12,
+493.61,
+68.98
+],
+"rot": 4.35,
+"scale": [
+0.4,
+0.44,
+0.44
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+258.27,
+490.69,
+68.96
+],
+"rot": 3.35,
+"scale": [
+1.27,
+1.0,
+1.15
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+258.01,
+491.54,
+68.94
+],
+"rot": 5.34,
+"scale": [
+1.29,
+1.03,
+1.24
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+256.31,
+495.95,
+68.94
+],
+"rot": 6.2,
+"scale": [
+1.87,
+1.45,
+1.3
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+255.93,
+496.64,
+68.97
+],
+"rot": 1.17,
+"scale": [
+0.54,
+0.45,
+0.39
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.25,
+472.76,
+68.97
+],
+"rot": 3.17,
+"scale": [
+0.77,
+0.85,
+0.84
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.99,
+465.9,
+68.96
+],
+"rot": 3.92,
+"scale": [
+0.76,
+0.68,
+0.7
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.08,
+470.95,
+68.94
+],
+"rot": 0.21,
+"scale": [
+1.43,
+1.11,
+1.37
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+265.49,
+472.37,
+68.97
+],
+"rot": 0.34,
+"scale": [
+0.86,
+0.79,
+0.78
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+259.35,
+488.18,
+72.06
+],
+"rot": 3.74,
+"scale": [
+1.43,
+1.3,
+1.12
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+259.75,
+487.02,
+72.09
+],
+"rot": 1.51,
+"scale": [
+0.88,
+0.69,
+0.79
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.24,
+478.12,
+72.07
+],
+"rot": 1.13,
+"scale": [
+1.03,
+1.18,
+1.32
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.55,
+469.37,
+72.09
+],
+"rot": 0.18,
+"scale": [
+0.81,
+0.87,
+1.05
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+256.51,
+495.15,
+75.21
+],
+"rot": 3.57,
+"scale": [
+0.91,
+0.76,
+0.94
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+261.55,
+482.45,
+78.32
+],
+"rot": 0.14,
+"scale": [
+1.1,
+0.88,
+1.05
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+259.97,
+486.37,
+78.34
+],
+"rot": 2.71,
+"scale": [
+0.5,
+0.56,
+0.7
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.38,
+475.03,
+78.32
+],
+"rot": 5.93,
+"scale": [
+1.01,
+0.9,
+1.12
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+262.18,
+480.65,
+78.34
+],
+"rot": 0.07,
+"scale": [
+0.46,
+0.39,
+0.37
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.18,
+478.23,
+78.33
+],
+"rot": 4.49,
+"scale": [
+0.89,
+0.97,
+1.2
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.05,
+475.96,
+78.34
+],
+"rot": 1.74,
+"scale": [
+0.33,
+0.4,
+0.37
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+262.56,
+479.52,
+78.32
+],
+"rot": 0.6,
+"scale": [
+0.84,
+0.89,
+0.87
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.55,
+474.65,
+78.34
+],
+"rot": 4.63,
+"scale": [
+0.6,
+0.49,
+0.41
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+255.94,
+496.44,
+81.45
+],
+"rot": 2.45,
+"scale": [
+0.73,
+0.8,
+0.93
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+258.02,
+491.36,
+81.46
+],
+"rot": 6.27,
+"scale": [
+0.72,
+0.64,
+0.75
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+256.66,
+494.78,
+81.46
+],
+"rot": 3.39,
+"scale": [
+0.46,
+0.41,
+0.43
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+262.61,
+479.55,
+81.43
+],
+"rot": 1.39,
+"scale": [
+1.71,
+1.46,
+1.76
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.61,
+477.19,
+81.43
+],
+"rot": 5.55,
+"scale": [
+0.95,
+0.99,
+0.98
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.23,
+475.44,
+81.44
+],
+"rot": 4.9,
+"scale": [
+0.69,
+0.83,
+0.83
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.86,
+466.1,
+81.46
+],
+"rot": 0.8,
+"scale": [
+0.34,
+0.4,
+0.43
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.52,
+469.57,
+81.43
+],
+"rot": 1.89,
+"scale": [
+1.06,
+1.18,
+1.09
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.6,
+469.17,
+81.43
+],
+"rot": 1.29,
+"scale": [
+1.12,
+1.29,
+1.29
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.29,
+467.7,
+81.45
+],
+"rot": 3.74,
+"scale": [
+0.98,
+0.92,
+0.96
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.52,
+477.38,
+84.57
+],
+"rot": 1.68,
+"scale": [
+0.78,
+0.61,
+0.49
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.12,
+478.53,
+84.54
+],
+"rot": 4.35,
+"scale": [
+1.44,
+1.27,
+1.52
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.54,
+477.22,
+84.58
+],
+"rot": 3.99,
+"scale": [
+0.39,
+0.47,
+0.48
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+255.51,
+497.53,
+87.69
+],
+"rot": 3.75,
+"scale": [
+0.72,
+0.77,
+0.69
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.78,
+491.95,
+87.7
+],
+"rot": 2.29,
+"scale": [
+0.62,
+0.59,
+0.65
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+259.69,
+486.9,
+87.66
+],
+"rot": 2.92,
+"scale": [
+1.52,
+1.3,
+1.46
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+264.49,
+474.95,
+87.68
+],
+"rot": 2.97,
+"scale": [
+1.04,
+1.03,
+1.32
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.58,
+492.46,
+90.8
+],
+"rot": 4.4,
+"scale": [
+1.05,
+1.05,
+1.22
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+256.29,
+495.54,
+90.79
+],
+"rot": 1.13,
+"scale": [
+1.51,
+1.37,
+1.45
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+257.05,
+493.84,
+90.8
+],
+"rot": 1.79,
+"scale": [
+1.23,
+1.05,
+1.17
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+259.69,
+486.86,
+90.8
+],
+"rot": 1.85,
+"scale": [
+0.98,
+1.15,
+1.44
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+263.84,
+476.44,
+90.79
+],
+"rot": 4.82,
+"scale": [
+1.08,
+1.04,
+1.01
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+266.28,
+470.24,
+90.81
+],
+"rot": 4.0,
+"scale": [
+1.07,
+0.94,
+0.91
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+267.29,
+467.64,
+90.78
+],
+"rot": 0.43,
+"scale": [
+1.78,
+1.55,
+1.83
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.06,
+467.18,
+94.3
+],
+"rot": 3.02,
+"scale": [
+1.18,
+1.0,
+0.97
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+270.23,
+466.55,
+93.6
+],
+"rot": 2.5,
+"scale": [
+1.02,
+0.79,
+0.89
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+271.37,
+467.4,
+94.31
+],
+"rot": 3.62,
+"scale": [
+0.56,
+0.56,
+0.62
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+272.5,
+467.96,
+94.26
+],
+"rot": 1.54,
+"scale": [
+2.36,
+1.82,
+1.87
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.52,
+468.12,
+94.26
+],
+"rot": 5.78,
+"scale": [
+2.37,
+2.14,
+2.24
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+273.69,
+467.99,
+93.6
+],
+"rot": 0.48,
+"scale": [
+1.05,
+0.86,
+0.7
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+274.51,
+468.74,
+94.29
+],
+"rot": 1.95,
+"scale": [
+1.46,
+1.26,
+1.6
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+275.8,
+469.25,
+94.29
+],
+"rot": 4.79,
+"scale": [
+1.05,
+0.91,
+0.93
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+276.83,
+469.21,
+93.6
+],
+"rot": 5.55,
+"scale": [
+1.03,
+0.92,
+0.89
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+278.88,
+470.43,
+94.27
+],
+"rot": 1.35,
+"scale": [
+1.62,
+1.68,
+1.75
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+280.05,
+470.69,
+94.27
+],
+"rot": 1.92,
+"scale": [
+1.58,
+1.37,
+1.39
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+280.93,
+471.27,
+94.27
+],
+"rot": 5.87,
+"scale": [
+2.06,
+1.66,
+2.04
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+281.93,
+471.58,
+94.27
+],
+"rot": 2.66,
+"scale": [
+1.1,
+1.12,
+1.03
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+283.92,
+472.35,
+94.29
+],
+"rot": 4.04,
+"scale": [
+0.74,
+0.91,
+0.95
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+285.32,
+473.2,
+94.26
+],
+"rot": 1.65,
+"scale": [
+1.71,
+1.35,
+1.24
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+285.47,
+472.66,
+93.6
+],
+"rot": 0.73,
+"scale": [
+1.01,
+1.02,
+1.0
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+288.12,
+474.2,
+94.28
+],
+"rot": 0.11,
+"scale": [
+1.4,
+1.45,
+1.29
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+289.02,
+474.55,
+94.3
+],
+"rot": 5.46,
+"scale": [
+0.84,
+0.74,
+0.65
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+292.29,
+475.33,
+94.26
+],
+"rot": 4.94,
+"scale": [
+1.38,
+1.51,
+1.39
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_d",
+"p": [
+293.22,
+475.99,
+94.28
+],
+"rot": 1.41,
+"scale": [
+1.17,
+0.95,
+1.04
+],
+"status": "INVENTED",
+"label": "Balcony plants"
+},
+{
+"tree": "shrub_c",
+"p": [
+-98.73,
+275.56,
+54.24
+],
+"rot": 3.45,
+"scale": [
+0.85,
+0.8,
+0.94
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-97.37,
+275.81,
+54.25
+],
+"rot": 1.21,
+"scale": [
+0.85,
+0.66,
+0.63
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-96.31,
+276.36,
+54.31
+],
+"rot": 0.38,
+"scale": [
+0.59,
+0.54,
+0.64
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-95.54,
+276.48,
+54.32
+],
+"rot": 1.51,
+"scale": [
+0.33,
+0.41,
+0.34
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-94.94,
+276.64,
+54.35
+],
+"rot": 2.03,
+"scale": [
+0.29,
+0.22,
+0.28
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-94.65,
+277.45,
+54.33
+],
+"rot": 2.15,
+"scale": [
+0.55,
+0.42,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-93.08,
+277.68,
+54.28
+],
+"rot": 6.25,
+"scale": [
+0.51,
+0.57,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-90.43,
+278.72,
+54.28
+],
+"rot": 5.68,
+"scale": [
+0.67,
+0.62,
+0.58
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-89.92,
+278.82,
+54.32
+],
+"rot": 1.08,
+"scale": [
+0.38,
+0.43,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-89.06,
+279.47,
+54.21
+],
+"rot": 6.13,
+"scale": [
+1.29,
+1.09,
+1.27
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-87.83,
+280.0,
+54.26
+],
+"rot": 3.3,
+"scale": [
+0.88,
+0.66,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-87.0,
+280.05,
+54.33
+],
+"rot": 5.54,
+"scale": [
+0.24,
+0.27,
+0.35
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-86.74,
+279.7,
+53.64
+],
+"rot": 1.5,
+"scale": [
+0.28,
+0.28,
+0.36
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-85.41,
+280.43,
+54.23
+],
+"rot": 1.43,
+"scale": [
+0.81,
+0.84,
+0.95
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-84.42,
+280.85,
+54.24
+],
+"rot": 0.4,
+"scale": [
+0.65,
+0.81,
+1.08
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-84.47,
+280.46,
+53.61
+],
+"rot": 2.8,
+"scale": [
+0.67,
+0.52,
+0.43
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-83.8,
+280.87,
+53.61
+],
+"rot": 0.01,
+"scale": [
+0.54,
+0.54,
+0.69
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-83.31,
+281.57,
+54.29
+],
+"rot": 0.83,
+"scale": [
+0.59,
+0.57,
+0.62
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-83.61,
+283.34,
+54.27
+],
+"rot": 3.57,
+"scale": [
+0.79,
+0.69,
+0.85
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-86.44,
+289.44,
+54.33
+],
+"rot": 2.09,
+"scale": [
+0.29,
+0.31,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-86.51,
+289.4,
+53.63
+],
+"rot": 4.95,
+"scale": [
+0.3,
+0.32,
+0.26
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-86.6,
+290.91,
+54.34
+],
+"rot": 5.19,
+"scale": [
+0.36,
+0.32,
+0.3
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-99.45,
+277.36,
+54.28
+],
+"rot": 1.56,
+"scale": [
+0.7,
+0.72,
+0.93
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-99.48,
+277.34,
+53.63
+],
+"rot": 5.79,
+"scale": [
+0.47,
+0.4,
+0.52
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-99.65,
+277.96,
+53.62
+],
+"rot": 4.44,
+"scale": [
+0.57,
+0.47,
+0.45
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-99.97,
+278.77,
+54.37
+],
+"rot": 1.59,
+"scale": [
+0.79,
+0.66,
+0.69
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-100.25,
+279.83,
+54.31
+],
+"rot": 5.81,
+"scale": [
+0.62,
+0.48,
+0.48
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-100.22,
+279.67,
+53.64
+],
+"rot": 2.08,
+"scale": [
+0.25,
+0.25,
+0.27
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-100.56,
+280.57,
+53.62
+],
+"rot": 5.3,
+"scale": [
+0.57,
+0.47,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-100.81,
+281.68,
+54.3
+],
+"rot": 5.02,
+"scale": [
+0.71,
+0.61,
+0.62
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-100.81,
+281.63,
+53.62
+],
+"rot": 2.74,
+"scale": [
+0.56,
+0.46,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-100.98,
+282.38,
+54.29
+],
+"rot": 5.99,
+"scale": [
+0.54,
+0.59,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-101.58,
+283.27,
+54.27
+],
+"rot": 5.48,
+"scale": [
+0.64,
+0.72,
+0.94
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-102.27,
+284.02,
+54.28
+],
+"rot": 4.99,
+"scale": [
+0.77,
+0.73,
+0.6
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-102.27,
+284.26,
+53.62
+],
+"rot": 5.48,
+"scale": [
+0.53,
+0.42,
+0.44
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-101.99,
+284.77,
+54.38
+],
+"rot": 2.22,
+"scale": [
+0.57,
+0.55,
+0.55
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_f",
+"p": [
+-97.56,
+279.61,
+54.1
+],
+"rot": 4.64,
+"scale": [
+0.91,
+1.12,
+0.95
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_e",
+"p": [
+-87.11,
+284.51,
+54.18
+],
+"rot": 3.17,
+"scale": [
+1.18,
+1.06,
+0.88
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_a",
+"p": [
+-94.76,
+287.21,
+55.58
+],
+"rot": 4.24,
+"scale": [
+0.62,
+0.52,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-94.33,
+287.54,
+55.33
+],
+"rot": 4.66,
+"scale": [
+0.66,
+0.71,
+0.58
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-94.32,
+287.69,
+55.85
+],
+"rot": 3.14,
+"scale": [
+0.86,
+0.75,
+0.91
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-93.77,
+287.29,
+55.53
+],
+"rot": 1.06,
+"scale": [
+0.69,
+0.55,
+0.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-15.67,
+478.58,
+70.03
+],
+"rot": 3.0,
+"scale": [
+0.53,
+0.54,
+0.71
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-11.09,
+466.97,
+70.01
+],
+"rot": 5.53,
+"scale": [
+0.78,
+0.75,
+0.81
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-11.0,
+466.48,
+70.11
+],
+"rot": 0.17,
+"scale": [
+0.43,
+0.33,
+0.35
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+6.79,
+469.92,
+70.0
+],
+"rot": 5.4,
+"scale": [
+0.94,
+0.73,
+0.82
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+6.14,
+471.38,
+70.03
+],
+"rot": 0.37,
+"scale": [
+0.52,
+0.53,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+6.61,
+470.11,
+70.02
+],
+"rot": 0.41,
+"scale": [
+0.56,
+0.58,
+0.51
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+6.03,
+471.45,
+70.06
+],
+"rot": 1.4,
+"scale": [
+0.48,
+0.36,
+0.4
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+6.36,
+470.81,
+70.06
+],
+"rot": 0.12,
+"scale": [
+0.28,
+0.34,
+0.42
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+2.1,
+481.62,
+70.11
+],
+"rot": 3.63,
+"scale": [
+0.54,
+0.5,
+0.51
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+2.72,
+480.11,
+70.0
+],
+"rot": 3.89,
+"scale": [
+0.62,
+0.7,
+0.85
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-18.83,
+486.39,
+73.46
+],
+"rot": 3.74,
+"scale": [
+0.42,
+0.45,
+0.46
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-18.64,
+486.14,
+73.35
+],
+"rot": 3.55,
+"scale": [
+1.01,
+0.75,
+0.85
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-16.25,
+480.06,
+73.35
+],
+"rot": 5.91,
+"scale": [
+0.62,
+0.68,
+0.68
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-16.39,
+480.44,
+73.37
+],
+"rot": 0.02,
+"scale": [
+0.79,
+0.66,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-16.99,
+481.92,
+73.39
+],
+"rot": 5.46,
+"scale": [
+0.46,
+0.56,
+0.46
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-16.16,
+479.77,
+73.45
+],
+"rot": 5.09,
+"scale": [
+0.78,
+0.78,
+0.84
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-16.19,
+479.73,
+73.38
+],
+"rot": 0.31,
+"scale": [
+0.49,
+0.55,
+0.68
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-15.23,
+477.49,
+73.35
+],
+"rot": 4.53,
+"scale": [
+0.91,
+0.77,
+1.04
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-15.18,
+477.06,
+73.46
+],
+"rot": 5.24,
+"scale": [
+0.61,
+0.66,
+0.76
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-14.27,
+474.88,
+73.39
+],
+"rot": 4.93,
+"scale": [
+0.65,
+0.51,
+0.66
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-14.08,
+474.43,
+73.46
+],
+"rot": 4.6,
+"scale": [
+0.67,
+0.52,
+0.52
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-13.1,
+471.86,
+73.4
+],
+"rot": 0.31,
+"scale": [
+0.37,
+0.45,
+0.44
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-12.51,
+470.47,
+73.39
+],
+"rot": 4.68,
+"scale": [
+0.66,
+0.52,
+0.65
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-12.45,
+470.31,
+73.45
+],
+"rot": 0.52,
+"scale": [
+0.76,
+0.74,
+0.78
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+7.94,
+466.75,
+73.39
+],
+"rot": 3.55,
+"scale": [
+0.72,
+0.55,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+7.6,
+467.71,
+73.4
+],
+"rot": 0.69,
+"scale": [
+0.51,
+0.39,
+0.49
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+2.68,
+480.16,
+73.42
+],
+"rot": 2.0,
+"scale": [
+0.31,
+0.29,
+0.26
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+2.39,
+480.93,
+73.4
+],
+"rot": 2.19,
+"scale": [
+0.51,
+0.38,
+0.35
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+2.63,
+480.42,
+73.39
+],
+"rot": 0.39,
+"scale": [
+0.6,
+0.45,
+0.39
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+2.56,
+480.28,
+73.46
+],
+"rot": 0.26,
+"scale": [
+0.51,
+0.49,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+2.55,
+480.63,
+73.37
+],
+"rot": 4.21,
+"scale": [
+0.48,
+0.58,
+0.62
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+2.64,
+480.36,
+73.4
+],
+"rot": 2.97,
+"scale": [
+0.42,
+0.42,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-0.46,
+487.95,
+73.36
+],
+"rot": 3.45,
+"scale": [
+0.62,
+0.65,
+0.84
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-0.51,
+488.39,
+73.39
+],
+"rot": 6.23,
+"scale": [
+0.62,
+0.53,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+0.0,
+486.9,
+73.4
+],
+"rot": 0.36,
+"scale": [
+0.45,
+0.49,
+0.44
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+0.38,
+486.04,
+73.4
+],
+"rot": 4.81,
+"scale": [
+0.3,
+0.38,
+0.44
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-0.18,
+487.56,
+73.37
+],
+"rot": 5.65,
+"scale": [
+0.62,
+0.51,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-1.0,
+489.53,
+73.46
+],
+"rot": 1.15,
+"scale": [
+0.64,
+0.51,
+0.66
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-18.8,
+486.58,
+76.74
+],
+"rot": 1.51,
+"scale": [
+0.51,
+0.51,
+0.68
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-18.86,
+486.79,
+76.7
+],
+"rot": 2.06,
+"scale": [
+0.9,
+0.7,
+0.82
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-18.97,
+486.94,
+76.75
+],
+"rot": 1.28,
+"scale": [
+0.33,
+0.42,
+0.36
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-11.18,
+466.9,
+76.74
+],
+"rot": 2.56,
+"scale": [
+0.4,
+0.45,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+2.31,
+481.32,
+76.7
+],
+"rot": 3.76,
+"scale": [
+0.83,
+0.69,
+0.65
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+2.69,
+480.01,
+76.73
+],
+"rot": 3.94,
+"scale": [
+0.51,
+0.51,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+2.38,
+480.81,
+76.73
+],
+"rot": 0.92,
+"scale": [
+0.47,
+0.57,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+2.07,
+481.7,
+76.77
+],
+"rot": 3.99,
+"scale": [
+0.21,
+0.26,
+0.34
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+0.77,
+484.84,
+76.77
+],
+"rot": 0.86,
+"scale": [
+0.4,
+0.31,
+0.37
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-2.8,
+494.15,
+76.81
+],
+"rot": 4.7,
+"scale": [
+0.76,
+0.6,
+0.6
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+6.73,
+466.09,
+80.09
+],
+"rot": 1.87,
+"scale": [
+0.45,
+0.53,
+0.63
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+7.06,
+466.19,
+80.16
+],
+"rot": 3.98,
+"scale": [
+0.62,
+0.61,
+0.49
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-18.37,
+485.19,
+80.15
+],
+"rot": 1.1,
+"scale": [
+0.75,
+0.7,
+0.67
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-18.23,
+485.02,
+80.16
+],
+"rot": 4.97,
+"scale": [
+0.43,
+0.48,
+0.45
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-18.07,
+484.61,
+80.16
+],
+"rot": 5.72,
+"scale": [
+0.37,
+0.39,
+0.38
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-18.06,
+484.47,
+80.1
+],
+"rot": 3.02,
+"scale": [
+0.38,
+0.41,
+0.33
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-16.13,
+479.65,
+80.16
+],
+"rot": 1.0,
+"scale": [
+0.42,
+0.44,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-16.69,
+481.13,
+80.12
+],
+"rot": 5.42,
+"scale": [
+0.26,
+0.31,
+0.39
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-16.1,
+479.69,
+80.05
+],
+"rot": 5.7,
+"scale": [
+1.06,
+0.8,
+1.0
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-16.28,
+480.03,
+80.11
+],
+"rot": 0.18,
+"scale": [
+0.41,
+0.36,
+0.38
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+6.49,
+470.39,
+80.16
+],
+"rot": 5.6,
+"scale": [
+0.4,
+0.33,
+0.39
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+6.46,
+470.36,
+80.16
+],
+"rot": 3.64,
+"scale": [
+0.55,
+0.46,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+3.86,
+477.14,
+80.08
+],
+"rot": 2.58,
+"scale": [
+0.66,
+0.59,
+0.79
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+3.56,
+478.04,
+80.07
+],
+"rot": 1.74,
+"scale": [
+0.51,
+0.58,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+3.93,
+476.69,
+80.04
+],
+"rot": 0.46,
+"scale": [
+1.05,
+0.79,
+1.05
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+2.9,
+479.41,
+80.1
+],
+"rot": 0.85,
+"scale": [
+0.43,
+0.49,
+0.4
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+1.4,
+483.58,
+80.08
+],
+"rot": 0.95,
+"scale": [
+0.67,
+0.58,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+1.26,
+483.72,
+80.16
+],
+"rot": 5.27,
+"scale": [
+0.47,
+0.49,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+0.11,
+486.89,
+80.08
+],
+"rot": 3.56,
+"scale": [
+0.51,
+0.52,
+0.64
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-0.1,
+487.12,
+80.16
+],
+"rot": 6.08,
+"scale": [
+0.68,
+0.53,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+0.26,
+486.33,
+80.08
+],
+"rot": 5.67,
+"scale": [
+0.45,
+0.51,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+0.36,
+486.09,
+80.07
+],
+"rot": 6.01,
+"scale": [
+0.49,
+0.56,
+0.72
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-0.29,
+487.55,
+80.15
+],
+"rot": 3.42,
+"scale": [
+0.93,
+0.77,
+0.83
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-9.25,
+460.29,
+83.66
+],
+"rot": 5.39,
+"scale": [
+0.54,
+0.62,
+0.61
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-10.2,
+464.14,
+83.6
+],
+"rot": 0.9,
+"scale": [
+0.5,
+0.47,
+0.62
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-10.8,
+465.17,
+83.56
+],
+"rot": 1.78,
+"scale": [
+0.64,
+0.66,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-10.86,
+465.2,
+82.91
+],
+"rot": 0.83,
+"scale": [
+0.31,
+0.33,
+0.28
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-11.25,
+466.49,
+83.66
+],
+"rot": 5.74,
+"scale": [
+0.39,
+0.4,
+0.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-11.86,
+467.36,
+83.61
+],
+"rot": 0.05,
+"scale": [
+0.36,
+0.43,
+0.43
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-11.81,
+467.32,
+82.92
+],
+"rot": 3.5,
+"scale": [
+0.24,
+0.29,
+0.24
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-12.06,
+468.4,
+83.57
+],
+"rot": 0.63,
+"scale": [
+0.67,
+0.55,
+0.74
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-12.95,
+469.89,
+83.58
+],
+"rot": 2.94,
+"scale": [
+0.53,
+0.62,
+0.7
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-13.0,
+469.81,
+82.91
+],
+"rot": 5.25,
+"scale": [
+0.43,
+0.37,
+0.45
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-14.48,
+474.87,
+83.59
+],
+"rot": 2.23,
+"scale": [
+0.42,
+0.48,
+0.56
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-15.78,
+476.8,
+83.59
+],
+"rot": 4.44,
+"scale": [
+0.73,
+0.57,
+0.73
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-16.23,
+477.89,
+83.61
+],
+"rot": 0.62,
+"scale": [
+0.39,
+0.35,
+0.4
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-17.8,
+483.93,
+83.56
+],
+"rot": 5.43,
+"scale": [
+0.77,
+0.64,
+0.7
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-17.9,
+483.79,
+82.9
+],
+"rot": 4.87,
+"scale": [
+0.5,
+0.45,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-18.76,
+484.94,
+83.66
+],
+"rot": 1.73,
+"scale": [
+0.75,
+0.67,
+0.55
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-19.14,
+486.76,
+83.53
+],
+"rot": 1.07,
+"scale": [
+0.89,
+0.9,
+1.14
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-19.75,
+487.56,
+83.53
+],
+"rot": 1.58,
+"scale": [
+0.91,
+0.86,
+0.91
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+3.19,
+441.67,
+70.02
+],
+"rot": 3.18,
+"scale": [
+0.54,
+0.55,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+3.45,
+441.77,
+70.01
+],
+"rot": 0.76,
+"scale": [
+0.87,
+0.72,
+0.63
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+11.44,
+444.65,
+70.02
+],
+"rot": 0.41,
+"scale": [
+0.46,
+0.49,
+0.65
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-5.94,
+453.77,
+70.07
+],
+"rot": 3.59,
+"scale": [
+0.27,
+0.26,
+0.28
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-5.94,
+453.66,
+70.11
+],
+"rot": 5.06,
+"scale": [
+0.61,
+0.47,
+0.49
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-2.34,
+444.53,
+70.06
+],
+"rot": 6.04,
+"scale": [
+0.36,
+0.42,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-2.15,
+444.07,
+70.05
+],
+"rot": 6.07,
+"scale": [
+0.57,
+0.48,
+0.38
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+11.26,
+458.23,
+70.11
+],
+"rot": 0.31,
+"scale": [
+0.37,
+0.43,
+0.35
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+11.81,
+456.88,
+70.11
+],
+"rot": 5.55,
+"scale": [
+0.61,
+0.7,
+0.66
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+4.23,
+441.86,
+73.38
+],
+"rot": 1.8,
+"scale": [
+0.71,
+0.59,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+4.77,
+442.1,
+73.41
+],
+"rot": 6.04,
+"scale": [
+0.36,
+0.33,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-5.24,
+451.81,
+73.47
+],
+"rot": 4.81,
+"scale": [
+0.45,
+0.42,
+0.43
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+15.75,
+446.77,
+73.46
+],
+"rot": 1.76,
+"scale": [
+0.48,
+0.42,
+0.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+12.61,
+445.35,
+76.72
+],
+"rot": 3.39,
+"scale": [
+0.66,
+0.62,
+0.56
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+11.5,
+444.67,
+76.68
+],
+"rot": 4.82,
+"scale": [
+0.84,
+0.9,
+1.04
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+10.28,
+444.31,
+76.72
+],
+"rot": 0.4,
+"scale": [
+0.64,
+0.54,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+12.22,
+445.05,
+76.81
+],
+"rot": 6.18,
+"scale": [
+0.72,
+0.58,
+0.59
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+11.0,
+444.65,
+76.81
+],
+"rot": 2.28,
+"scale": [
+0.53,
+0.49,
+0.61
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+12.51,
+445.25,
+76.81
+],
+"rot": 0.55,
+"scale": [
+0.41,
+0.49,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+14.73,
+445.99,
+76.7
+],
+"rot": 5.59,
+"scale": [
+0.74,
+0.76,
+0.72
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+13.58,
+445.56,
+76.8
+],
+"rot": 2.34,
+"scale": [
+0.59,
+0.56,
+0.65
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-5.19,
+451.71,
+76.73
+],
+"rot": 2.5,
+"scale": [
+0.46,
+0.5,
+0.55
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-4.55,
+450.34,
+76.72
+],
+"rot": 1.6,
+"scale": [
+0.71,
+0.57,
+0.47
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-4.42,
+449.72,
+76.67
+],
+"rot": 5.37,
+"scale": [
+0.93,
+0.98,
+0.86
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-1.09,
+440.68,
+80.3
+],
+"rot": 0.26,
+"scale": [
+0.72,
+0.61,
+0.76
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-2.02,
+442.02,
+80.2
+],
+"rot": 6.03,
+"scale": [
+0.67,
+0.7,
+0.83
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-2.24,
+442.85,
+79.56
+],
+"rot": 0.31,
+"scale": [
+0.37,
+0.33,
+0.28
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-2.22,
+443.91,
+80.21
+],
+"rot": 1.94,
+"scale": [
+0.57,
+0.6,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-3.64,
+446.87,
+80.31
+],
+"rot": 3.55,
+"scale": [
+0.8,
+0.68,
+0.64
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-4.47,
+447.99,
+80.31
+],
+"rot": 1.19,
+"scale": [
+0.54,
+0.62,
+0.62
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-4.54,
+447.93,
+79.57
+],
+"rot": 3.69,
+"scale": [
+0.32,
+0.25,
+0.27
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-5.08,
+450.57,
+80.31
+],
+"rot": 5.06,
+"scale": [
+0.77,
+0.64,
+0.63
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-5.87,
+452.94,
+80.2
+],
+"rot": 2.52,
+"scale": [
+0.66,
+0.7,
+0.88
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+-5.99,
+452.8,
+79.56
+],
+"rot": 4.75,
+"scale": [
+0.3,
+0.32,
+0.32
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+-6.93,
+454.95,
+80.3
+],
+"rot": 0.87,
+"scale": [
+0.74,
+0.73,
+0.94
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+-7.55,
+456.67,
+80.27
+],
+"rot": 0.38,
+"scale": [
+0.28,
+0.31,
+0.42
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_f",
+"p": [
+-5.31,
+456.51,
+80.1
+],
+"rot": 2.36,
+"scale": [
+1.5,
+1.34,
+1.48
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_a",
+"p": [
+1.5,
+429.7,
+69.95
+],
+"rot": 0.51,
+"scale": [
+0.98,
+0.8,
+1.07
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+0.9,
+430.22,
+69.9
+],
+"rot": 1.99,
+"scale": [
+1.48,
+1.21,
+1.21
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+1.16,
+431.64,
+69.94
+],
+"rot": 5.77,
+"scale": [
+0.74,
+0.75,
+0.76
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+0.12,
+433.25,
+69.93
+],
+"rot": 4.55,
+"scale": [
+0.97,
+0.97,
+1.04
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-0.73,
+434.8,
+70.0
+],
+"rot": 1.91,
+"scale": [
+0.71,
+0.54,
+0.58
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+-0.81,
+435.42,
+69.94
+],
+"rot": 6.09,
+"scale": [
+0.63,
+0.78,
+0.87
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+2.8,
+430.12,
+69.98
+],
+"rot": 6.03,
+"scale": [
+0.81,
+0.67,
+0.85
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+4.46,
+430.52,
+69.31
+],
+"rot": 2.34,
+"scale": [
+0.7,
+0.54,
+0.55
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+5.81,
+431.84,
+70.07
+],
+"rot": 5.24,
+"scale": [
+0.86,
+0.76,
+0.88
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+7.17,
+431.92,
+70.07
+],
+"rot": 0.01,
+"scale": [
+0.64,
+0.66,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+7.65,
+432.23,
+70.02
+],
+"rot": 4.2,
+"scale": [
+0.44,
+0.52,
+0.55
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+8.76,
+432.91,
+69.98
+],
+"rot": 3.42,
+"scale": [
+0.67,
+0.65,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+10.22,
+433.09,
+70.01
+],
+"rot": 0.23,
+"scale": [
+0.69,
+0.54,
+0.57
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+10.39,
+432.95,
+69.31
+],
+"rot": 2.95,
+"scale": [
+0.71,
+0.55,
+0.58
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+12.08,
+434.59,
+70.0
+],
+"rot": 3.08,
+"scale": [
+0.66,
+0.52,
+0.42
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+14.33,
+434.78,
+69.98
+],
+"rot": 2.84,
+"scale": [
+0.88,
+0.67,
+0.9
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+14.26,
+434.35,
+69.32
+],
+"rot": 4.52,
+"scale": [
+0.48,
+0.41,
+0.41
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+15.92,
+435.4,
+70.01
+],
+"rot": 1.78,
+"scale": [
+0.48,
+0.51,
+0.61
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+16.34,
+436.2,
+70.07
+],
+"rot": 1.97,
+"scale": [
+0.58,
+0.62,
+0.71
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+17.15,
+435.96,
+69.97
+],
+"rot": 2.38,
+"scale": [
+0.82,
+0.62,
+0.77
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_c",
+"p": [
+18.21,
+435.9,
+69.32
+],
+"rot": 0.59,
+"scale": [
+0.52,
+0.48,
+0.53
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_d",
+"p": [
+19.33,
+436.82,
+70.07
+],
+"rot": 0.53,
+"scale": [
+1.01,
+0.79,
+0.8
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_f",
+"p": [
+3.73,
+434.14,
+70.17
+],
+"rot": 1.63,
+"scale": [
+1.19,
+1.23,
+1.33
+],
+"status": "INVENTED",
+"label": "Roof tree"
+},
+{
+"tree": "shrub_a",
+"p": [
+7.71,
+437.24,
+71.12
+],
+"rot": 0.92,
+"scale": [
+0.65,
+0.61,
+0.5
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+6.98,
+437.06,
+70.88
+],
+"rot": 1.99,
+"scale": [
+0.6,
+0.48,
+0.54
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+8.03,
+437.02,
+70.82
+],
+"rot": 2.39,
+"scale": [
+0.53,
+0.52,
+0.64
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_a",
+"p": [
+7.8,
+436.65,
+71.34
+],
+"rot": 2.85,
+"scale": [
+0.47,
+0.57,
+0.74
+],
+"status": "INVENTED",
+"label": "Roof planting"
+},
+{
+"tree": "shrub_b",
+"p": [
+8.09,
+437.33,
+71.21
+],
+"rot": 0.91,
+"scale": [
+0.56,
+0.52,
+0.45
+],
+"status": "INVENTED",
+"label": "Roof planting"
+}
+]

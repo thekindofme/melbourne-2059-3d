@@ -1,0 +1,1370 @@
+[
+{
+"tree": "gum_a",
+"p": [
+290.44,
+198.4,
+5.4
+],
+"rot": 4.73,
+"scale": 0.749,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+353.79,
+195.36,
+3.76
+],
+"rot": 3.59,
+"scale": 0.768,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+228.9,
+192.93,
+6.41
+],
+"rot": 5.91,
+"scale": 0.812,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_b",
+"p": [
+269.89,
+191.84,
+5.47
+],
+"rot": 3.69,
+"scale": 0.776,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_b",
+"p": [
+340.96,
+191.54,
+3.77
+],
+"rot": 1.95,
+"scale": 0.847,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_a",
+"p": [
+286.6,
+190.34,
+5.19
+],
+"rot": 3.67,
+"scale": 0.873,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+159.23,
+187.15,
+10.76
+],
+"rot": 3.41,
+"scale": 0.773,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_a",
+"p": [
+351.35,
+185.89,
+3.66
+],
+"rot": 2.49,
+"scale": 0.804,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+146.27,
+185.46,
+10.07
+],
+"rot": 2.83,
+"scale": 0.861,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_b",
+"p": [
+329.27,
+184.84,
+3.77
+],
+"rot": 3.76,
+"scale": 0.866,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_a",
+"p": [
+133.33,
+183.29,
+8.68
+],
+"rot": 0.85,
+"scale": 0.734,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "gum_b",
+"p": [
+176.6,
+175.01,
+6.53
+],
+"rot": 2.88,
+"scale": 0.74,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+270.31,
+172.77,
+4.11
+],
+"rot": 4.23,
+"scale": 0.768,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_b",
+"p": [
+302.81,
+172.06,
+3.9
+],
+"rot": 3.82,
+"scale": 0.852,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_b",
+"p": [
+290.84,
+168.27,
+3.55
+],
+"rot": 4.64,
+"scale": 0.845,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_b",
+"p": [
+273.81,
+163.98,
+2.91
+],
+"rot": 5.05,
+"scale": 0.723,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_a",
+"p": [
+348.38,
+163.89,
+2.01
+],
+"rot": 5.09,
+"scale": 0.867,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "gum_a",
+"p": [
+303.86,
+160.59,
+1.57
+],
+"rot": 4.79,
+"scale": 0.742,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+293.13,
+160.56,
+2.15
+],
+"rot": 1.1,
+"scale": 0.822,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "brushbox_a",
+"p": [
+351.71,
+67.83,
+2.28
+],
+"rot": 3.5,
+"scale": 0.616,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+326.24,
+66.04,
+2.23
+],
+"rot": 1.92,
+"scale": 0.681,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+299.91,
+62.43,
+2.31
+],
+"rot": 2.41,
+"scale": 0.66,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+278.03,
+60.17,
+2.45
+],
+"rot": 0.61,
+"scale": 0.633,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+252.31,
+57.84,
+2.37
+],
+"rot": 4.49,
+"scale": 0.641,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+351.42,
+57.56,
+2.97
+],
+"rot": 0.8,
+"scale": 0.582,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+326.74,
+57.02,
+2.65
+],
+"rot": 2.48,
+"scale": 0.607,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+226.74,
+55.26,
+2.25
+],
+"rot": 2.5,
+"scale": 0.579,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+301.34,
+54.94,
+2.27
+],
+"rot": 5.18,
+"scale": 0.641,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+159.56,
+54.39,
+2.37
+],
+"rot": 0.17,
+"scale": 0.575,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+278.51,
+53.5,
+2.49
+],
+"rot": 2.24,
+"scale": 0.597,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+141.42,
+53.23,
+2.62
+],
+"rot": 3.42,
+"scale": 0.637,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+203.36,
+52.52,
+2.19
+],
+"rot": 2.84,
+"scale": 0.567,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+130.82,
+51.9,
+2.68
+],
+"rot": 0.19,
+"scale": 0.637,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+120.38,
+50.9,
+2.71
+],
+"rot": 4.95,
+"scale": 0.563,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+252.71,
+50.47,
+2.48
+],
+"rot": 5.55,
+"scale": 0.59,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "brushbox_a",
+"p": [
+228.2,
+47.89,
+2.45
+],
+"rot": 4.86,
+"scale": 0.632,
+"status": "EXISTING",
+"label": "Brush box"
+},
+{
+"tree": "palm_a",
+"p": [
+186.98,
+42.93,
+2.5
+],
+"rot": 4.6,
+"scale": 0.699,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+203.65,
+33.48,
+2.8
+],
+"rot": 2.19,
+"scale": 0.931,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "palm_a",
+"p": [
+188.68,
+31.5,
+2.82
+],
+"rot": 1.59,
+"scale": 0.709,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+175.62,
+26.75,
+2.78
+],
+"rot": 4.5,
+"scale": 0.765,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "palm_a",
+"p": [
+118.22,
+26.06,
+8.43
+],
+"rot": 0.64,
+"scale": 0.681,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "plane_c",
+"p": [
+350.99,
+19.97,
+3.28
+],
+"rot": 5.25,
+"scale": 1.068,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+330.09,
+19.51,
+2.26
+],
+"rot": 1.18,
+"scale": 1.022,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+124.36,
+16.52,
+9.5
+],
+"rot": 2.95,
+"scale": 0.71,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "plane_c",
+"p": [
+205.38,
+13.86,
+2.82
+],
+"rot": 4.83,
+"scale": 0.913,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+170.21,
+13.52,
+2.8
+],
+"rot": 1.1,
+"scale": 0.704,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+191.94,
+12.78,
+2.82
+],
+"rot": 1.48,
+"scale": 0.755,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+129.9,
+11.81,
+8.91
+],
+"rot": 1.73,
+"scale": 0.733,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "plane_b",
+"p": [
+354.55,
+7.63,
+3.4
+],
+"rot": 0.92,
+"scale": 0.998,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+151.86,
+6.83,
+6.25
+],
+"rot": 4.08,
+"scale": 0.632,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "plane_c",
+"p": [
+328.59,
+6.36,
+3.38
+],
+"rot": 1.7,
+"scale": 0.944,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+254.21,
+6.11,
+3.31
+],
+"rot": 0.22,
+"scale": 1.076,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+295.91,
+5.61,
+3.27
+],
+"rot": 5.7,
+"scale": 0.98,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+334.21,
+4.08,
+3.35
+],
+"rot": 5.1,
+"scale": 1.073,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+317.44,
+4.07,
+3.36
+],
+"rot": 2.88,
+"scale": 0.89,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+193.1,
+3.07,
+2.79
+],
+"rot": 1.38,
+"scale": 0.755,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+279.08,
+2.46,
+3.38
+],
+"rot": 5.75,
+"scale": 1.038,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "plane_a",
+"p": [
+264.38,
+-0.25,
+3.31
+],
+"rot": 0.74,
+"scale": 0.988,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+306.59,
+-1.93,
+3.39
+],
+"rot": 4.4,
+"scale": 0.95,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+286.63,
+-2.25,
+3.39
+],
+"rot": 1.81,
+"scale": 0.892,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+246.34,
+-2.48,
+3.31
+],
+"rot": 2.22,
+"scale": 1.013,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+302.15,
+-4.49,
+3.39
+],
+"rot": 0.49,
+"scale": 0.944,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+235.79,
+-4.99,
+3.23
+],
+"rot": 4.63,
+"scale": 1.047,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+352.61,
+-14.68,
+2.45
+],
+"rot": 2.7,
+"scale": 1.038,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+286.98,
+-15.07,
+3.36
+],
+"rot": 5.39,
+"scale": 0.927,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+299.54,
+-15.32,
+3.35
+],
+"rot": 1.53,
+"scale": 0.92,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "palm_a",
+"p": [
+164.34,
+-21.49,
+8.13
+],
+"rot": 3.31,
+"scale": 0.661,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+180.02,
+-25.61,
+6.03
+],
+"rot": 1.45,
+"scale": 0.677,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+155.96,
+-26.96,
+9.35
+],
+"rot": 1.44,
+"scale": 0.708,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+191.32,
+-29.25,
+5.79
+],
+"rot": 0.96,
+"scale": 0.676,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "palm_a",
+"p": [
+170.55,
+-30.06,
+7.35
+],
+"rot": 3.78,
+"scale": 0.632,
+"status": "EXISTING",
+"label": "Canary Island date palm"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+180.32,
+-33.84,
+6.08
+],
+"rot": 2.91,
+"scale": 0.669,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+190.53,
+-36.67,
+5.79
+],
+"rot": 4.45,
+"scale": 0.675,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "gum_a",
+"p": [
+284,
+168,
+3.76
+],
+"rot": 3.46,
+"scale": 0.723,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+318,
+170,
+3.59
+],
+"rot": 0.33,
+"scale": 0.741,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_b",
+"p": [
+333,
+167.5,
+2.65
+],
+"rot": 1.44,
+"scale": 0.804,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+362,
+163,
+2.03
+],
+"rot": 2.17,
+"scale": 0.676,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_a",
+"p": [
+377,
+164,
+2.22
+],
+"rot": 2.68,
+"scale": 0.799,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+396,
+161,
+2.06
+],
+"rot": 0.91,
+"scale": 0.687,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+420,
+158,
+2.1
+],
+"rot": 4.27,
+"scale": 0.632,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_b",
+"p": [
+438,
+157,
+2.42
+],
+"rot": 1.45,
+"scale": 0.672,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+462,
+158.5,
+2.85
+],
+"rot": 2.28,
+"scale": 0.609,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_a",
+"p": [
+484,
+147,
+2.66
+],
+"rot": 3.23,
+"scale": 0.683,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+510,
+133.5,
+2.72
+],
+"rot": 0.84,
+"scale": 0.754,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_b",
+"p": [
+528,
+124,
+2.47
+],
+"rot": 4.17,
+"scale": 0.691,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+545,
+117,
+2.45
+],
+"rot": 4.83,
+"scale": 0.611,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_a",
+"p": [
+566,
+99,
+2.14
+],
+"rot": 0.87,
+"scale": 0.688,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+588,
+82,
+1.96
+],
+"rot": 1.24,
+"scale": 0.659,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_b",
+"p": [
+612,
+64,
+1.95
+],
+"rot": 3.06,
+"scale": 0.711,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "redgum_a",
+"p": [
+638,
+40,
+2.07
+],
+"rot": 5.2,
+"scale": 0.772,
+"status": "EXISTING",
+"label": "River red gum"
+},
+{
+"tree": "gum_a",
+"p": [
+540,
+170,
+2.95
+],
+"rot": 4.1,
+"scale": 0.957,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "gum_b",
+"p": [
+552,
+150,
+2.72
+],
+"rot": 0.88,
+"scale": 0.995,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_a",
+"p": [
+448,
+197,
+3.89
+],
+"rot": 6.16,
+"scale": 0.904,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "gum_b",
+"p": [
+470,
+206,
+3.23
+],
+"rot": 5.79,
+"scale": 0.772,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_a",
+"p": [
+300,
+203,
+4.86
+],
+"rot": 2.83,
+"scale": 0.824,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "plane_c",
+"p": [
+322,
+206,
+4.71
+],
+"rot": 6.0,
+"scale": 0.737,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "gum_b",
+"p": [
+340,
+199,
+3.83
+],
+"rot": 5.56,
+"scale": 0.728,
+"status": "EXISTING",
+"label": "Spotted gum"
+},
+{
+"tree": "gum_a",
+"p": [
+386,
+206,
+3.81
+],
+"rot": 3.07,
+"scale": 0.878,
+"status": "EXISTING",
+"label": "Lemon-scented gum"
+},
+{
+"tree": "plane_a",
+"p": [
+398,
+66,
+2.36
+],
+"rot": 3.33,
+"scale": 0.735,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+412,
+58,
+2.58
+],
+"rot": 0.46,
+"scale": 0.979,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+432,
+50,
+2.66
+],
+"rot": 4.12,
+"scale": 0.955,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+452,
+44,
+3.32
+],
+"rot": 2.44,
+"scale": 0.94,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+470,
+36,
+3.3
+],
+"rot": 5.42,
+"scale": 0.891,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+492,
+28,
+3.01
+],
+"rot": 2.57,
+"scale": 0.965,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+512,
+14,
+2.87
+],
+"rot": 2.34,
+"scale": 1.056,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+532,
+3,
+2.91
+],
+"rot": 1.83,
+"scale": 1.005,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+552,
+-16,
+3.91
+],
+"rot": 5.81,
+"scale": 0.963,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+574,
+-40,
+4.14
+],
+"rot": 3.91,
+"scale": 0.862,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+596,
+-66,
+3.42
+],
+"rot": 6.05,
+"scale": 0.941,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_b",
+"p": [
+420,
+30,
+2.42
+],
+"rot": 0.46,
+"scale": 1.099,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_a",
+"p": [
+438,
+14,
+2.42
+],
+"rot": 1.84,
+"scale": 1.098,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "plane_c",
+"p": [
+404,
+14,
+3.34
+],
+"rot": 3.17,
+"scale": 0.821,
+"status": "EXISTING",
+"label": "London plane"
+},
+{
+"tree": "jacaranda_a",
+"p": [
+378,
+2,
+2.45
+],
+"rot": 1.87,
+"scale": 0.802,
+"status": "EXISTING",
+"label": "Jacaranda"
+},
+{
+"tree": "plane_a",
+"p": [
+488,
+-30,
+3.33
+],
+"rot": 0.95,
+"scale": 1.094,
+"status": "EXISTING",
+"label": "London plane"
+}
+]

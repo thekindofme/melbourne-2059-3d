@@ -1,0 +1,62 @@
+[
+{
+"name": "crowd_bridge",
+"p": [
+45.07,
+158.83,
+9.92
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People on Princes Bridge"
+},
+{
+"name": "crowd_lane",
+"p": [
+140.15,
+412.88,
+13.53
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People in Hosier Lane"
+},
+{
+"name": "crowd_nbank",
+"p": [
+-21.29,
+133.13,
+2.68
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People on the north bank"
+},
+{
+"name": "crowd_prom",
+"p": [
+31.51,
+43.03,
+2.99
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People on the promenade"
+},
+{
+"name": "crowd_swan",
+"p": [
+-5.35,
+289.44,
+7.81
+],
+"rot": 0,
+"scale": 1,
+"status": "PROJECTED",
+"label": "People on Swanston Street and at tram stop 13"
+}
+]
